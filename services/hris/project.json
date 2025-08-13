@@ -1,0 +1,34 @@
+{
+  "root": "services/hris",
+  "sourceRoot": "services/hris",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nx/nest:build",
+      "options": {
+        "outputPath": "dist/services/hris",
+        "root": "services/hris"
+      }
+    },
+    "serve": {
+      "executor": "@nx/nest:server",
+      "options": {
+        "buildTarget": "hris:build"
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "options": {
+        "lintFilePatterns": ["services/hris/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["coverage/services/hris"],
+      "options": {
+        "jestConfig": "services/hris/jest.config.ts",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

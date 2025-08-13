@@ -1,2 +1,6 @@
-packages: 
-  - "packages/*"
+packages:
+  - 'packages/*'
+  - 'apps/*'
+  - 'services/*'
+  - 'shared'
+  - 'axios-client'

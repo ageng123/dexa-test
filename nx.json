@@ -22,5 +22,9 @@
         }
       }
     }
-  ]
+  ],
+  "projects": {
+    "employee_app": "apps/employee_app"
+  },
+
 }

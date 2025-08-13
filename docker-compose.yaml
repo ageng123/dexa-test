@@ -1,0 +1,40 @@
+version: "3.9"
+
+services:
+  pgsql:
+    container_name: db_hexa_hr
+    image: postgres
+    hostname: localhost
+    ports:
+      - "54321:5432"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: hris
+    volumes:
+      - ./db:/var/lib/postgresql/data
+    restart: unless-stopped
+  pgadmin:
+    container_name: container-pgadmin
+    image: dpage/pgadmin4
+    depends_on:
+      - pgsql
+    ports:
+      - "5050:80"
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: root
+    restart: unless-stopped
+  minio:
+    container_name: dexa_oss
+    image: minio/minio:latest
+    ports:
+      - "9080:9000"
+      - "9090:9090"
+    volumes:
+      - ./oss:/data
+    command: server /data --console-address ":9090"
+    restart: unless-stopped
+    environment:
+      MINIO_ROOT_USER: root
+      MINIO_ROOT_PASSWORD: dexaroot

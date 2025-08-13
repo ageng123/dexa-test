@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/hris/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/hris/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/hris",
+  "projects": {
+    "absence_service": {
+      "type": "application",
+      "root": "apps/absence_service",
+      "entryFile": "main",
+      "sourceRoot": "apps/absence_service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/absence_service/tsconfig.app.json"
+      }
+    },
+    "auth": {
+      "type": "library",
+      "root": "libs/auth",
+      "entryFile": "index",
+      "sourceRoot": "libs/auth/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/auth/tsconfig.lib.json"
+      }
+    },
+    "auth-lib": {
+      "type": "library",
+      "root": "libs/auth-lib",
+      "entryFile": "index",
+      "sourceRoot": "libs/auth-lib/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/auth-lib/tsconfig.lib.json"
+      }
+    },
+    "employee_service": {
+      "type": "application",
+      "root": "apps/employee_service",
+      "entryFile": "main",
+      "sourceRoot": "apps/employee_service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/employee_service/tsconfig.app.json"
+      }
+    },
+    "file_service": {
+      "type": "application",
+      "root": "apps/file_service",
+      "entryFile": "main",
+      "sourceRoot": "apps/file_service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/file_service/tsconfig.app.json"
+      }
+    },
+    "hr_service": {
+      "type": "application",
+      "root": "apps/hr_service",
+      "entryFile": "main",
+      "sourceRoot": "apps/hr_service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/hr_service/tsconfig.app.json"
+      }
+    },
+    "hris": {
+      "type": "application",
+      "root": "apps/hris",
+      "entryFile": "main",
+      "sourceRoot": "apps/hris/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/hris/tsconfig.app.json"
+      }
+    },
+    "profile_service": {
+      "type": "application",
+      "root": "apps/profile_service",
+      "entryFile": "main",
+      "sourceRoot": "apps/profile_service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/profile_service/tsconfig.app.json"
+      }
+    },
+    "shared": {
+      "type": "library",
+      "root": "libs/shared",
+      "entryFile": "index",
+      "sourceRoot": "libs/shared/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/shared/tsconfig.lib.json"
+      }
+    }
+  }
+}

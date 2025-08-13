@@ -1,0 +1,84 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model users {
+  id           String    @unique @db.Uuid
+  employee_id  String    @db.Uuid
+  email        String
+  company_mail String?
+  password     String
+  remember_me  Boolean
+  status       String
+  created_at   DateTime?
+  updated_at   DateTime?
+  deleted_at   DateTime?
+
+  @@index([email, company_mail, password, id, employee_id])
+}
+
+model employees {
+  id           String    @unique @db.Uuid
+  tenant_id    String?
+  first_name   String
+  last_name    String?
+  avatar       String?
+  phone_number String?
+  created_at   DateTime  @default(now())
+  updated_at   DateTime  @default(now())
+  deleted_at   DateTime?
+
+  @@index([id, tenant_id])
+}
+
+model positions {
+  id          String    @unique @db.Uuid
+  tenant_id   String?
+  name        String
+  parent_id   String?
+  description String?
+  created_at  DateTime  @default(now())
+  updated_at  DateTime  @default(now())
+  deleted_at  DateTime?
+
+  @@index([tenant_id, id, parent_id])
+}
+
+model employees_positions {
+  id          String    @unique @db.Uuid
+  employee_id String
+  position_id String
+  created_at  DateTime?
+  updated_at  DateTime?
+}
+
+model roles {
+  id        String  @unique @db.Uuid
+  name      String
+  tenant_id String?
+  parent_id String?
+
+  @@index([parent_id, tenant_id, id])
+}
+
+model employee_roles {
+  id          String @unique @db.Uuid
+  employee_id String
+  role_id     String
+}
+
+model absences {
+  id          String    @unique @db.Uuid
+  date        Int?
+  month       Int?
+  year        BigInt?
+  clock_in    DateTime?
+  clock_out   DateTime?
+  employee_id String
+}
