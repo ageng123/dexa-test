@@ -8,7 +8,8 @@ export class EmployeeServiceRepository {
     ) {
     }
     async getAll(){
-        const data = await this.model.getAll();
+        const user = await this.model.getAllUser()
+        const data = await this.model.getAll([...user.map(i => i.id)]);
         const tmpData: any = [];
         for(let i of data){
             const user = await this.model.getUserByIdEmployee(i.id)
@@ -42,5 +43,13 @@ export class EmployeeServiceRepository {
     }
     deleteUser(userId: string, employeeId: string){
         return this.model.delete(userId, employeeId);
+    }
+    createEmployeeRole(data: any) {
+        return this.model.createRole(data)
+    }
+    updateEmployeeRole(id: string, data: any) {
+        return this.model.updateRole(id, data)
+    }
+    async assignRole(userId: string, roleId: string){
     }
 }

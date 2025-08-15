@@ -25,7 +25,7 @@ export class EmployeeServiceController {
   ) {}
 
   @Post()
-
+  @UseGuards(GlobalAuthJwtGuard)
   async storeEmployee(
       @Body() data: EmployeeInputDto
   ): Promise<any> {
@@ -37,6 +37,7 @@ export class EmployeeServiceController {
     })
   }
   @Put(":id")
+  @UseGuards(GlobalAuthJwtGuard)
   async updateEmployee(@Param('id') id: string, @Body() data: EmployeeUpdateDto): Promise<any> {
     const user = await this.repos.getUserById(id)
     if(!user) throw new NotFoundException(`Invalid User`)
@@ -53,6 +54,7 @@ export class EmployeeServiceController {
     });
   }
   @Get("")
+  @UseGuards(GlobalAuthJwtGuard)
   async getEmployee(): Promise<any> {
     let data = await this.repos.getAll()
 
@@ -85,14 +87,17 @@ export class EmployeeServiceController {
     });
   }
   @Get(":id")
+  @UseGuards(GlobalAuthJwtGuard)
   getEmployeeById(@Param("id") id): any {
     return this.repos.getUserById(id)
   }
   @Patch("suspend/:id")
+  @UseGuards(GlobalAuthJwtGuard)
   suspendEmployee(@Param("id") id: string): any {
     return this.repos.updateUser(id, {status: "SUSPENDED"}, {})
   }
   @Delete(":id")
+  @UseGuards(GlobalAuthJwtGuard)
   async deleteEmployee(@Param("id") id,@Body() data): Promise<any> {
     const user  = await this.repos.getUserById(id)
     return this.repos.deleteUser(id,`${user?.employee?.id}`)

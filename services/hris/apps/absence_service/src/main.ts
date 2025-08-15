@@ -13,6 +13,21 @@ async function bootstrap() {
         transform: true,
       })
   )
+    app.enableCors({
+        origin: ["http://localhost:3080", "http://localhost:3081"],
+        methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+        allowedHeaders: [
+            "Content-Type",
+            "Authorization",
+            "Cache-Control",
+            "X-Requested-With",
+            "Expires",
+            "Pragma"
+        ],
+        credentials: true,
+
+
+    })
     app.useGlobalInterceptors(new ResponseInterceptor())
   await app.listen(process.env.ABSENCE_PORT ?? 3000);
 }

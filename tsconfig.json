@@ -5,6 +5,12 @@
   "references": [
     {
       "path": "./packages/axios-client"
+    },
+    {
+      "path": "./apps/hr-app"
+    },
+    {
+      "path": "./apps/employee-app"
     }
   ]
 }

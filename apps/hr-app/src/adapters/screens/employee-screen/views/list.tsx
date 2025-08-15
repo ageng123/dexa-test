@@ -1,7 +1,7 @@
 import {
     Avatar,
     Button,
-    ButtonGroup,
+    ButtonGroup, Modal, ModalBody, ModalHeader,
     Table,
     TableBody,
     TableCell,
@@ -51,10 +51,16 @@ const ListEmployeeScreen = () => {
                             </TableCell>
                             <TableCell className={"w-[100]"}>
                                 <ButtonGroup className={"mx-auto"} outline={false} pill={false}>
-                                    <Button onClick={() => vm.editEmployeeHandler(item.user.id)}>
+                                    <Button color={"green"} onClick={() => vm.editEmployeeHandler(item.user.id)}>
                                         Edit
                                     </Button>
-                                    <Button>
+                                    <Button onClick={
+                                            () => vm.confirmDelete(
+                                                item.id, () => vm.onDeleteHandler(item.user.id)
+                                            )
+
+                                        }
+                                            color={"red"}>
                                         Hapus
                                     </Button>
                                 </ButtonGroup>
@@ -71,6 +77,27 @@ const ListEmployeeScreen = () => {
                 Tambah Data Karyawan
             </Button>
             {renderTable()}
+            <Modal show={vm.showModal} onClose={vm.confirmDelete}>
+                <ModalHeader>
+                    Delete Confirmation
+                </ModalHeader>
+                <ModalBody>
+                    <div className="flex flex-col gap-4">
+                        <div className="justify-start">
+                            Are You Sure You Want to Delete This Data ?
+                        </div>
+                        <div className="justify-end flex flex-row gap-2">
+                            <Button onClick={vm.confirmDelete} color={"alternative"}>
+                                No
+                            </Button>
+                            <Button color={"red"} onClick={vm.deleteAction}>
+                                Yes, Continue
+                            </Button>
+                        </div>
+                    </div>
+
+                </ModalBody>
+            </Modal>
         </div>
     )
 }

@@ -1,0 +1,1090 @@
+[1/2] STEP 1/10: FROM node:23-alpine AS builder
+[1/2] STEP 1/10: FROM node:23-alpine AS builder
+[1/2] STEP 1/10: FROM node:23-alpine AS builder
+[1/2] STEP 1/10: FROM node:23-alpine AS builder
+[1/2] STEP 2/10: WORKDIR /app
+--> 27a0bd2bde04
+[1/2] STEP 3/10: COPY services/hris ./
+[1/2] STEP 2/10: WORKDIR /app
+[1/2] STEP 2/10: WORKDIR /app
+--> 40ef870b07d2
+--> 326df848eb83
+[1/2] STEP 3/10: COPY services/hris ./
+[1/2] STEP 3/10: COPY services/hris ./
+[1/2] STEP 2/10: WORKDIR /app
+--> cc799c3ab9e6
+[1/2] STEP 3/10: COPY services/hris ./
+--> 244a8a1ed122
+--> 2da557955a23
+[1/2] STEP 4/10: COPY .env ./.env
+--> b8a88838165a
+--> 89cc098f4a3a
+[1/2] STEP 4/10: COPY .env ./.env
+[1/2] STEP 4/10: COPY .env ./.env
+[1/2] STEP 4/10: COPY .env ./.env
+--> 0c9fcd660e84
+--> 588fa51101f6
+[1/2] STEP 5/10: RUN rm -rf project.json
+[1/2] STEP 5/10: RUN rm -rf project.json
+--> ab74fd9dc7eb
+--> d4a7397e54d4
+[1/2] STEP 5/10: RUN rm -rf project.json
+[1/2] STEP 5/10: RUN rm -rf project.json
+--> 2def271fc686
+--> 9f13bd7d595c
+[1/2] STEP 6/10: RUN apk add --no-cache python3 make g++ bash
+[1/2] STEP 6/10: RUN apk add --no-cache python3 make g++ bash
+--> 11f2d15ce70b
+--> 3c25785ed105
+[1/2] STEP 6/10: RUN apk add --no-cache python3 make g++ bash
+[1/2] STEP 6/10: RUN apk add --no-cache python3 make g++ bash
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/APKINDEX.tar.gz
+(1/30) Installing ncurses-terminfo-base (6.5_p20250503-r0)
+(2/30) Installing libncursesw (6.5_p20250503-r0)
+(1/30) Installing ncurses-terminfo-base (6.5_p20250503-r0)
+(2/30) Installing libncursesw (6.5_p20250503-r0)
+(3/30) Installing readline (8.2.13-r1)
+(1/30) Installing ncurses-terminfo-base (6.5_p20250503-r0)
+(1/30) Installing ncurses-terminfo-base (6.5_p20250503-r0)
+(2/30) Installing libncursesw (6.5_p20250503-r0)
+(2/30) Installing libncursesw (6.5_p20250503-r0)
+(4/30) Installing bash (5.2.37-r0)
+(3/30) Installing readline (8.2.13-r1)
+(3/30) Installing readline (8.2.13-r1)
+(3/30) Installing readline (8.2.13-r1)
+(4/30) Installing bash (5.2.37-r0)
+(4/30) Installing bash (5.2.37-r0)
+(4/30) Installing bash (5.2.37-r0)
+Executing bash-5.2.37-r0.post-install
+(5/30) Installing libstdc++-dev (14.2.0-r6)
+Executing bash-5.2.37-r0.post-install
+(5/30) Installing libstdc++-dev (14.2.0-r6)
+Executing bash-5.2.37-r0.post-install
+(5/30) Installing libstdc++-dev (14.2.0-r6)
+Executing bash-5.2.37-r0.post-install
+(5/30) Installing libstdc++-dev (14.2.0-r6)
+(6/30) Installing jansson (2.14.1-r0)
+(7/30) Installing zstd-libs (1.5.7-r0)
+(6/30) Installing jansson (2.14.1-r0)
+(7/30) Installing zstd-libs (1.5.7-r0)
+(8/30) Installing binutils (2.44-r2)
+(6/30) Installing jansson (2.14.1-r0)
+(7/30) Installing zstd-libs (1.5.7-r0)
+(8/30) Installing binutils (2.44-r2)
+(6/30) Installing jansson (2.14.1-r0)
+(7/30) Installing zstd-libs (1.5.7-r0)
+(8/30) Installing binutils (2.44-r2)
+(8/30) Installing binutils (2.44-r2)
+(9/30) Installing libgomp (14.2.0-r6)
+(10/30) Installing libatomic (14.2.0-r6)
+(11/30) Installing gmp (6.3.0-r3)
+(9/30) Installing libgomp (14.2.0-r6)
+(9/30) Installing libgomp (14.2.0-r6)
+(12/30) Installing isl26 (0.26-r1)
+(10/30) Installing libatomic (14.2.0-r6)
+(11/30) Installing gmp (6.3.0-r3)
+(10/30) Installing libatomic (14.2.0-r6)
+(11/30) Installing gmp (6.3.0-r3)
+(12/30) Installing isl26 (0.26-r1)
+(12/30) Installing isl26 (0.26-r1)
+(9/30) Installing libgomp (14.2.0-r6)
+(10/30) Installing libatomic (14.2.0-r6)
+(11/30) Installing gmp (6.3.0-r3)
+(13/30) Installing mpfr4 (4.2.1_p1-r0)
+(12/30) Installing isl26 (0.26-r1)
+(14/30) Installing mpc1 (1.3.1-r1)
+(15/30) Installing gcc (14.2.0-r6)
+(13/30) Installing mpfr4 (4.2.1_p1-r0)
+(13/30) Installing mpfr4 (4.2.1_p1-r0)
+(14/30) Installing mpc1 (1.3.1-r1)
+(15/30) Installing gcc (14.2.0-r6)
+(13/30) Installing mpfr4 (4.2.1_p1-r0)
+(14/30) Installing mpc1 (1.3.1-r1)
+(15/30) Installing gcc (14.2.0-r6)
+(14/30) Installing mpc1 (1.3.1-r1)
+(15/30) Installing gcc (14.2.0-r6)
+(16/30) Installing musl-dev (1.2.5-r10)
+(16/30) Installing musl-dev (1.2.5-r10)
+(16/30) Installing musl-dev (1.2.5-r10)
+(16/30) Installing musl-dev (1.2.5-r10)
+(17/30) Installing g++ (14.2.0-r6)
+(17/30) Installing g++ (14.2.0-r6)
+(17/30) Installing g++ (14.2.0-r6)
+(17/30) Installing g++ (14.2.0-r6)
+(18/30) Installing make (4.4.1-r3)
+(19/30) Installing libbz2 (1.0.8-r6)
+(20/30) Installing libexpat (2.7.1-r0)
+(21/30) Installing libffi (3.4.8-r0)
+(22/30) Installing gdbm (1.24-r0)
+(23/30) Installing xz-libs (5.8.1-r0)
+(24/30) Installing mpdecimal (4.0.1-r0)
+(25/30) Installing libpanelw (6.5_p20250503-r0)
+(26/30) Installing sqlite-libs (3.49.2-r1)
+(18/30) Installing make (4.4.1-r3)
+(19/30) Installing libbz2 (1.0.8-r6)
+(20/30) Installing libexpat (2.7.1-r0)
+(21/30) Installing libffi (3.4.8-r0)
+(22/30) Installing gdbm (1.24-r0)
+(23/30) Installing xz-libs (5.8.1-r0)
+(24/30) Installing mpdecimal (4.0.1-r0)
+(25/30) Installing libpanelw (6.5_p20250503-r0)
+(26/30) Installing sqlite-libs (3.49.2-r1)
+(27/30) Installing python3 (3.12.11-r0)
+(27/30) Installing python3 (3.12.11-r0)
+(18/30) Installing make (4.4.1-r3)
+(19/30) Installing libbz2 (1.0.8-r6)
+(20/30) Installing libexpat (2.7.1-r0)
+(21/30) Installing libffi (3.4.8-r0)
+(22/30) Installing gdbm (1.24-r0)
+(23/30) Installing xz-libs (5.8.1-r0)
+(24/30) Installing mpdecimal (4.0.1-r0)
+(25/30) Installing libpanelw (6.5_p20250503-r0)
+(26/30) Installing sqlite-libs (3.49.2-r1)
+(27/30) Installing python3 (3.12.11-r0)
+(18/30) Installing make (4.4.1-r3)
+(19/30) Installing libbz2 (1.0.8-r6)
+(20/30) Installing libexpat (2.7.1-r0)
+(21/30) Installing libffi (3.4.8-r0)
+(22/30) Installing gdbm (1.24-r0)
+(23/30) Installing xz-libs (5.8.1-r0)
+(24/30) Installing mpdecimal (4.0.1-r0)
+(25/30) Installing libpanelw (6.5_p20250503-r0)
+(26/30) Installing sqlite-libs (3.49.2-r1)
+(27/30) Installing python3 (3.12.11-r0)
+(28/30) Installing python3-pycache-pyc0 (3.12.11-r0)
+(28/30) Installing python3-pycache-pyc0 (3.12.11-r0)
+(28/30) Installing python3-pycache-pyc0 (3.12.11-r0)
+(29/30) Installing pyc (3.12.11-r0)
+(30/30) Installing python3-pyc (3.12.11-r0)
+Executing busybox-1.37.0-r18.trigger
+OK: 263 MiB in 48 packages
+--> 216d1364fa35
+[1/2] STEP 7/10: RUN corepack enable
+--> d37aa0ed7d62
+[1/2] STEP 8/10: RUN pnpm install
+(29/30) Installing pyc (3.12.11-r0)
+(30/30) Installing python3-pyc (3.12.11-r0)
+Executing busybox-1.37.0-r18.trigger
+OK: 263 MiB in 48 packages
+! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-10.14.0.tgz
+--> a7386b6be241
+[1/2] STEP 7/10: RUN corepack enable
+--> 42d256a458ad
+[1/2] STEP 8/10: RUN pnpm install
+! The local project doesn't define a 'packageManager' field. Corepack will now add one referencing pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748.
+! For more details about this field, consult the documentation at https://nodejs.org/api/packages.html#packagemanager
+
+! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-10.14.0.tgz
+@eslint/eslintrc is linked to /app/node_modules from /node_modules/.pnpm/@eslint+eslintrc@3.3.1/node_modules/@eslint/eslintrc
+@eslint/js is linked to /app/node_modules from /node_modules/.pnpm/@eslint+js@9.33.0/node_modules/@eslint/js
+@nestjs/schematics is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+schematics@11.0.7_chokidar@4.0.3_typescript@5.8.3/node_modules/@nestjs/schematics
+@nestjs/cli is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+cli@11.0.10_@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3_5b5980d1fa133793b3ee1e7cb14d46e8/node_modules/@nestjs/cli
+@swc/cli is linked to /app/node_modules from /node_modules/.pnpm/@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3/node_modules/@swc/cli
+@nestjs/testing is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+testing@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0._4c74e21d168b77223d525be10e870e1b/node_modules/@nestjs/testing
+@swc/core is linked to /app/node_modules from /node_modules/.pnpm/@swc+core@1.13.3_@swc+helpers@0.5.17/node_modules/@swc/core
+@types/amqplib is linked to /app/node_modules from /node_modules/.pnpm/@types+amqplib@0.10.7/node_modules/@types/amqplib
+@types/jest is linked to /app/node_modules from /node_modules/.pnpm/@types+jest@29.5.14/node_modules/@types/jest
+@types/minio is linked to /app/node_modules from /node_modules/.pnpm/@types+minio@7.1.1/node_modules/@types/minio
+@types/multer is linked to /app/node_modules from /node_modules/.pnpm/@types+multer@2.0.0/node_modules/@types/multer
+@types/node is linked to /app/node_modules from /node_modules/.pnpm/@types+node@22.17.1/node_modules/@types/node
+@types/passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/@types+passport-jwt@4.0.1/node_modules/@types/passport-jwt
+@types/express is linked to /app/node_modules from /node_modules/.pnpm/@types+express@5.0.3/node_modules/@types/express
+eslint is linked to /app/node_modules from /node_modules/.pnpm/eslint@9.33.0_jiti@2.5.1/node_modules/eslint
+eslint-config-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-config-prettier@10.1.8_eslint@9.33.0_jiti@2.5.1_/node_modules/eslint-config-prettier
+@types/pg is linked to /app/node_modules from /node_modules/.pnpm/@types+pg@8.15.5/node_modules/@types/pg
+@types/supertest is linked to /app/node_modules from /node_modules/.pnpm/@types+supertest@6.0.3/node_modules/@types/supertest
+eslint-plugin-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-plugin-prettier@5.5.4_@types+eslint@9.6.1_eslint-config-prettier@10.1.8_eslint@9_3a384dcedea3cb3f6c6f14a244180d44/node_modules/eslint-plugin-prettier
+globals is linked to /app/node_modules from /node_modules/.pnpm/globals@16.3.0/node_modules/globals
+jest is linked to /app/node_modules from /node_modules/.pnpm/jest@29.7.0_@types+node@22.17.1_babel-plugin-macros@3.1.0_ts-node@10.9.2_@swc+core@1.13_e2e9051cd7d805f3647861793916a578/node_modules/jest
+prettier is linked to /app/node_modules from /node_modules/.pnpm/prettier@3.6.2/node_modules/prettier
+prisma is linked to /app/node_modules from /node_modules/.pnpm/prisma@6.13.0_magicast@0.3.5_typescript@5.8.3/node_modules/prisma
+supertest is linked to /app/node_modules from /node_modules/.pnpm/supertest@7.1.4/node_modules/supertest
+ts-jest is linked to /app/node_modules from /node_modules/.pnpm/ts-jest@29.4.1_@babel+core@7.28.0_@jest+transform@30.0.5_@jest+types@30.0.5_babel-jest@_3b8dc1a3bcba2d89bf35b088685a9531/node_modules/ts-jest
+ts-node is linked to /app/node_modules from /node_modules/.pnpm/ts-node@10.9.2_@swc+core@1.13.3_@swc+helpers@0.5.17__@types+node@22.17.1_typescript@5.8.3/node_modules/ts-node
+ts-loader is linked to /app/node_modules from /node_modules/.pnpm/ts-loader@9.5.2_typescript@5.8.3_webpack@5.100.2_@swc+core@1.13.3_@swc+helpers@0.5.17__esbuild@0.25.5_/node_modules/ts-loader
+typescript is linked to /app/node_modules from /node_modules/.pnpm/typescript@5.8.3/node_modules/typescript
+tsconfig-paths is linked to /app/node_modules from /node_modules/.pnpm/tsconfig-paths@4.2.0/node_modules/tsconfig-paths
+typescript-eslint is linked to /app/node_modules from /node_modules/.pnpm/typescript-eslint@8.39.0_eslint@9.33.0_jiti@2.5.1__typescript@5.8.3/node_modules/typescript-eslint
+@faker-js/faker is linked to /app/node_modules from /node_modules/.pnpm/@faker-js+faker@9.9.0/node_modules/@faker-js/faker
+@nestjs/common is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_reflect-metadata@0.2.2_rxjs@7.8.2/node_modules/@nestjs/common
+source-map-support is linked to /app/node_modules from /node_modules/.pnpm/source-map-support@0.5.21/node_modules/source-map-support
+@nestjs/config is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+config@4.0.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14_21dcc2f7621b8b5487ab85d7ad2143bc/node_modules/@nestjs/config
+@nestjs/core is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+core@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._6b43ae8343efe3323bb5fcd8a3d61ef5/node_modules/@nestjs/core
+@nestjs/jwt is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+jwt@11.0.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_0f285f00119380d9826a154eb9f7c16f/node_modules/@nestjs/jwt
+@nestjs/passport is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+passport@11.0.5_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0_6c1f1cb5cdfdbf8dd3ae20fe663ccfad/node_modules/@nestjs/passport
+@nestjs/mapped-types is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+mapped-types@2.1.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validato_b032379d484bfb0f86cbc7916d936f59/node_modules/@nestjs/mapped-types
+@nestjs/platform-express is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+platform-express@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-val_b526c34b153db673bc7f39ff71491a51/node_modules/@nestjs/platform-express
+@prisma/client is linked to /app/node_modules from /node_modules/.pnpm/@prisma+client@6.13.0_prisma@6.13.0_magicast@0.3.5_typescript@5.8.3__typescript@5.8.3/node_modules/@prisma/client
+@types/uuid is linked to /app/node_modules from /node_modules/.pnpm/@types+uuid@10.0.0/node_modules/@types/uuid
+amqp-connection-manager is linked to /app/node_modules from /node_modules/.pnpm/amqp-connection-manager@4.1.14_amqplib@0.10.8/node_modules/amqp-connection-manager
+amqplib is linked to /app/node_modules from /node_modules/.pnpm/amqplib@0.10.8/node_modules/amqplib
+argon2 is linked to /app/node_modules from /node_modules/.pnpm/argon2@0.44.0/node_modules/argon2
+class-transformer is linked to /app/node_modules from /node_modules/.pnpm/class-transformer@0.5.1/node_modules/class-transformer
+class-validator is linked to /app/node_modules from /node_modules/.pnpm/class-validator@0.14.2/node_modules/class-validator
+minio is linked to /app/node_modules from /node_modules/.pnpm/minio@8.0.5/node_modules/minio
+multer is linked to /app/node_modules from /node_modules/.pnpm/multer@2.0.2/node_modules/multer
+nest-winston is linked to /app/node_modules from /node_modules/.pnpm/nest-winston@1.10.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._8a872b4ebaa592604294bd4d4b13a092/node_modules/nest-winston
+passport is linked to /app/node_modules from /node_modules/.pnpm/passport@0.7.0/node_modules/passport
+passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/passport-jwt@4.0.1/node_modules/passport-jwt
+pg is linked to /app/node_modules from /node_modules/.pnpm/pg@8.16.3/node_modules/pg
+reflect-metadata is linked to /app/node_modules from /node_modules/.pnpm/reflect-metadata@0.2.2/node_modules/reflect-metadata
+rxjs is linked to /app/node_modules from /node_modules/.pnpm/rxjs@7.8.2/node_modules/rxjs
+uuid is linked to /app/node_modules from /node_modules/.pnpm/uuid@11.1.0/node_modules/uuid
+winston is linked to /app/node_modules from /node_modules/.pnpm/winston@3.17.0/node_modules/winston
+winston-transport is linked to /app/node_modules from /node_modules/.pnpm/winston-transport@4.9.0/node_modules/winston-transport
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 10, reused 0, downloaded 5, added 0
+Progress: resolved 19, reused 0, downloaded 13, added 0
+ WARN  deprecated @types/minio@7.1.1: This is a stub types definition. minio provides its own type definitions, so you do not need this installed.
+Progress: resolved 23, reused 0, downloaded 20, added 0
+Progress: resolved 31, reused 0, downloaded 24, added 0
+Progress: resolved 42, reused 0, downloaded 32, added 0
+Progress: resolved 53, reused 0, downloaded 42, added 0
+Progress: resolved 53, reused 0, downloaded 48, added 0
+Progress: resolved 55, reused 0, downloaded 50, added 0
+Progress: resolved 55, reused 0, downloaded 51, added 0
+Progress: resolved 55, reused 0, downloaded 52, added 0
+! The local project doesn't define a 'packageManager' field. Corepack will now add one referencing pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748.
+! For more details about this field, consult the documentation at https://nodejs.org/api/packages.html#packagemanager
+
+@eslint/eslintrc is linked to /app/node_modules from /node_modules/.pnpm/@eslint+eslintrc@3.3.1/node_modules/@eslint/eslintrc
+@eslint/js is linked to /app/node_modules from /node_modules/.pnpm/@eslint+js@9.33.0/node_modules/@eslint/js
+@nestjs/cli is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+cli@11.0.10_@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3_5b5980d1fa133793b3ee1e7cb14d46e8/node_modules/@nestjs/cli
+@nestjs/schematics is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+schematics@11.0.7_chokidar@4.0.3_typescript@5.8.3/node_modules/@nestjs/schematics
+@swc/cli is linked to /app/node_modules from /node_modules/.pnpm/@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3/node_modules/@swc/cli
+@swc/core is linked to /app/node_modules from /node_modules/.pnpm/@swc+core@1.13.3_@swc+helpers@0.5.17/node_modules/@swc/core
+@nestjs/testing is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+testing@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0._4c74e21d168b77223d525be10e870e1b/node_modules/@nestjs/testing
+@types/amqplib is linked to /app/node_modules from /node_modules/.pnpm/@types+amqplib@0.10.7/node_modules/@types/amqplib
+@types/express is linked to /app/node_modules from /node_modules/.pnpm/@types+express@5.0.3/node_modules/@types/express
+@types/jest is linked to /app/node_modules from /node_modules/.pnpm/@types+jest@29.5.14/node_modules/@types/jest
+@types/minio is linked to /app/node_modules from /node_modules/.pnpm/@types+minio@7.1.1/node_modules/@types/minio
+@types/multer is linked to /app/node_modules from /node_modules/.pnpm/@types+multer@2.0.0/node_modules/@types/multer
+@types/node is linked to /app/node_modules from /node_modules/.pnpm/@types+node@22.17.1/node_modules/@types/node
+@types/passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/@types+passport-jwt@4.0.1/node_modules/@types/passport-jwt
+@types/pg is linked to /app/node_modules from /node_modules/.pnpm/@types+pg@8.15.5/node_modules/@types/pg
+@types/supertest is linked to /app/node_modules from /node_modules/.pnpm/@types+supertest@6.0.3/node_modules/@types/supertest
+eslint-config-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-config-prettier@10.1.8_eslint@9.33.0_jiti@2.5.1_/node_modules/eslint-config-prettier
+eslint is linked to /app/node_modules from /node_modules/.pnpm/eslint@9.33.0_jiti@2.5.1/node_modules/eslint
+eslint-plugin-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-plugin-prettier@5.5.4_@types+eslint@9.6.1_eslint-config-prettier@10.1.8_eslint@9_3a384dcedea3cb3f6c6f14a244180d44/node_modules/eslint-plugin-prettier
+jest is linked to /app/node_modules from /node_modules/.pnpm/jest@29.7.0_@types+node@22.17.1_babel-plugin-macros@3.1.0_ts-node@10.9.2_@swc+core@1.13_e2e9051cd7d805f3647861793916a578/node_modules/jest
+globals is linked to /app/node_modules from /node_modules/.pnpm/globals@16.3.0/node_modules/globals
+prettier is linked to /app/node_modules from /node_modules/.pnpm/prettier@3.6.2/node_modules/prettier
+prisma is linked to /app/node_modules from /node_modules/.pnpm/prisma@6.13.0_magicast@0.3.5_typescript@5.8.3/node_modules/prisma
+supertest is linked to /app/node_modules from /node_modules/.pnpm/supertest@7.1.4/node_modules/supertest
+ts-jest is linked to /app/node_modules from /node_modules/.pnpm/ts-jest@29.4.1_@babel+core@7.28.0_@jest+transform@30.0.5_@jest+types@30.0.5_babel-jest@_3b8dc1a3bcba2d89bf35b088685a9531/node_modules/ts-jest
+source-map-support is linked to /app/node_modules from /node_modules/.pnpm/source-map-support@0.5.21/node_modules/source-map-support
+ts-node is linked to /app/node_modules from /node_modules/.pnpm/ts-node@10.9.2_@swc+core@1.13.3_@swc+helpers@0.5.17__@types+node@22.17.1_typescript@5.8.3/node_modules/ts-node
+tsconfig-paths is linked to /app/node_modules from /node_modules/.pnpm/tsconfig-paths@4.2.0/node_modules/tsconfig-paths
+typescript is linked to /app/node_modules from /node_modules/.pnpm/typescript@5.8.3/node_modules/typescript
+typescript-eslint is linked to /app/node_modules from /node_modules/.pnpm/typescript-eslint@8.39.0_eslint@9.33.0_jiti@2.5.1__typescript@5.8.3/node_modules/typescript-eslint
+ts-loader is linked to /app/node_modules from /node_modules/.pnpm/ts-loader@9.5.2_typescript@5.8.3_webpack@5.100.2_@swc+core@1.13.3_@swc+helpers@0.5.17__esbuild@0.25.5_/node_modules/ts-loader
+@faker-js/faker is linked to /app/node_modules from /node_modules/.pnpm/@faker-js+faker@9.9.0/node_modules/@faker-js/faker
+@nestjs/common is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_reflect-metadata@0.2.2_rxjs@7.8.2/node_modules/@nestjs/common
+@nestjs/config is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+config@4.0.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14_21dcc2f7621b8b5487ab85d7ad2143bc/node_modules/@nestjs/config
+@nestjs/core is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+core@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._6b43ae8343efe3323bb5fcd8a3d61ef5/node_modules/@nestjs/core
+@nestjs/jwt is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+jwt@11.0.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_0f285f00119380d9826a154eb9f7c16f/node_modules/@nestjs/jwt
+@nestjs/mapped-types is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+mapped-types@2.1.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validato_b032379d484bfb0f86cbc7916d936f59/node_modules/@nestjs/mapped-types
+@nestjs/passport is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+passport@11.0.5_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0_6c1f1cb5cdfdbf8dd3ae20fe663ccfad/node_modules/@nestjs/passport
+@nestjs/platform-express is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+platform-express@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-val_b526c34b153db673bc7f39ff71491a51/node_modules/@nestjs/platform-express
+@prisma/client is linked to /app/node_modules from /node_modules/.pnpm/@prisma+client@6.13.0_prisma@6.13.0_magicast@0.3.5_typescript@5.8.3__typescript@5.8.3/node_modules/@prisma/client
+@types/uuid is linked to /app/node_modules from /node_modules/.pnpm/@types+uuid@10.0.0/node_modules/@types/uuid
+amqplib is linked to /app/node_modules from /node_modules/.pnpm/amqplib@0.10.8/node_modules/amqplib
+argon2 is linked to /app/node_modules from /node_modules/.pnpm/argon2@0.44.0/node_modules/argon2
+class-transformer is linked to /app/node_modules from /node_modules/.pnpm/class-transformer@0.5.1/node_modules/class-transformer
+class-validator is linked to /app/node_modules from /node_modules/.pnpm/class-validator@0.14.2/node_modules/class-validator
+minio is linked to /app/node_modules from /node_modules/.pnpm/minio@8.0.5/node_modules/minio
+amqp-connection-manager is linked to /app/node_modules from /node_modules/.pnpm/amqp-connection-manager@4.1.14_amqplib@0.10.8/node_modules/amqp-connection-manager
+multer is linked to /app/node_modules from /node_modules/.pnpm/multer@2.0.2/node_modules/multer
+nest-winston is linked to /app/node_modules from /node_modules/.pnpm/nest-winston@1.10.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._8a872b4ebaa592604294bd4d4b13a092/node_modules/nest-winston
+passport is linked to /app/node_modules from /node_modules/.pnpm/passport@0.7.0/node_modules/passport
+passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/passport-jwt@4.0.1/node_modules/passport-jwt
+pg is linked to /app/node_modules from /node_modules/.pnpm/pg@8.16.3/node_modules/pg
+reflect-metadata is linked to /app/node_modules from /node_modules/.pnpm/reflect-metadata@0.2.2/node_modules/reflect-metadata
+rxjs is linked to /app/node_modules from /node_modules/.pnpm/rxjs@7.8.2/node_modules/rxjs
+uuid is linked to /app/node_modules from /node_modules/.pnpm/uuid@11.1.0/node_modules/uuid
+winston-transport is linked to /app/node_modules from /node_modules/.pnpm/winston-transport@4.9.0/node_modules/winston-transport
+winston is linked to /app/node_modules from /node_modules/.pnpm/winston@3.17.0/node_modules/winston
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 6, reused 0, downloaded 3, added 0
+Progress: resolved 55, reused 0, downloaded 53, added 0
+(28/30) Installing python3-pycache-pyc0 (3.12.11-r0)
+Progress: resolved 10, reused 0, downloaded 7, added 0
+Progress: resolved 55, reused 0, downloaded 54, added 0
+Progress: resolved 17, reused 0, downloaded 13, added 0
+ WARN  deprecated @types/minio@7.1.1: This is a stub types definition. minio provides its own type definitions, so you do not need this installed.
+Progress: resolved 55, reused 0, downloaded 55, added 0
+Progress: resolved 27, reused 0, downloaded 20, added 0
+Progress: resolved 38, reused 0, downloaded 29, added 0
+Progress: resolved 44, reused 0, downloaded 33, added 0
+Progress: resolved 52, reused 0, downloaded 44, added 0
+Progress: resolved 53, reused 0, downloaded 51, added 0
+Progress: resolved 54, reused 0, downloaded 54, added 0
+Progress: resolved 55, reused 0, downloaded 54, added 0
+Progress: resolved 56, reused 0, downloaded 54, added 0
+Progress: resolved 57, reused 0, downloaded 54, added 0
+Progress: resolved 56, reused 0, downloaded 55, added 0
+Progress: resolved 63, reused 0, downloaded 56, added 0
+Progress: resolved 74, reused 0, downloaded 65, added 0
+(29/30) Installing pyc (3.12.11-r0)
+(30/30) Installing python3-pyc (3.12.11-r0)
+Executing busybox-1.37.0-r18.trigger
+OK: 263 MiB in 48 packages
+Progress: resolved 57, reused 0, downloaded 55, added 0
+Progress: resolved 77, reused 0, downloaded 67, added 0
+Progress: resolved 63, reused 0, downloaded 59, added 0
+Progress: resolved 79, reused 0, downloaded 69, added 0
+Progress: resolved 75, reused 0, downloaded 67, added 0
+--> 93d2400c163a
+[1/2] STEP 7/10: RUN corepack enable
+Progress: resolved 91, reused 0, downloaded 74, added 0
+Progress: resolved 78, reused 0, downloaded 73, added 0
+--> bc8a6bea23c0
+[1/2] STEP 8/10: RUN pnpm install
+! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-10.14.0.tgz
+Progress: resolved 95, reused 0, downloaded 82, added 0
+Progress: resolved 90, reused 0, downloaded 82, added 0
+Progress: resolved 99, reused 0, downloaded 85, added 0
+Progress: resolved 92, reused 0, downloaded 82, added 0
+Progress: resolved 103, reused 0, downloaded 88, added 0
+Progress: resolved 94, reused 0, downloaded 84, added 0
+Progress: resolved 107, reused 0, downloaded 89, added 0
+Progress: resolved 99, reused 0, downloaded 86, added 0
+Progress: resolved 112, reused 0, downloaded 95, added 0
+Progress: resolved 109, reused 0, downloaded 90, added 0
+Progress: resolved 123, reused 0, downloaded 104, added 0
+Progress: resolved 118, reused 0, downloaded 100, added 0
+Progress: resolved 133, reused 0, downloaded 112, added 0
+Progress: resolved 132, reused 0, downloaded 110, added 0
+Progress: resolved 146, reused 0, downloaded 127, added 0
+Progress: resolved 146, reused 0, downloaded 124, added 0
+Progress: resolved 152, reused 0, downloaded 130, added 0
+Progress: resolved 158, reused 0, downloaded 131, added 0
+Progress: resolved 160, reused 0, downloaded 136, added 0
+Progress: resolved 165, reused 0, downloaded 140, added 0
+Progress: resolved 167, reused 0, downloaded 143, added 0
+Progress: resolved 174, reused 0, downloaded 148, added 0
+Progress: resolved 177, reused 0, downloaded 154, added 0
+Progress: resolved 181, reused 0, downloaded 157, added 0
+Progress: resolved 182, reused 0, downloaded 158, added 0
+Progress: resolved 189, reused 0, downloaded 162, added 0
+Progress: resolved 187, reused 0, downloaded 163, added 0
+Progress: resolved 195, reused 0, downloaded 168, added 0
+Progress: resolved 191, reused 0, downloaded 167, added 0
+Progress: resolved 199, reused 0, downloaded 173, added 0
+Progress: resolved 192, reused 0, downloaded 168, added 0
+Progress: resolved 205, reused 0, downloaded 179, added 0
+Progress: resolved 194, reused 0, downloaded 170, added 0
+Progress: resolved 210, reused 0, downloaded 184, added 0
+Progress: resolved 198, reused 0, downloaded 176, added 0
+Progress: resolved 220, reused 0, downloaded 193, added 0
+Progress: resolved 202, reused 0, downloaded 178, added 0
+Progress: resolved 231, reused 0, downloaded 202, added 0
+Progress: resolved 208, reused 0, downloaded 183, added 0
+Progress: resolved 237, reused 0, downloaded 208, added 0
+Progress: resolved 212, reused 0, downloaded 187, added 0
+Progress: resolved 243, reused 0, downloaded 217, added 0
+Progress: resolved 216, reused 0, downloaded 190, added 0
+Progress: resolved 255, reused 0, downloaded 227, added 0
+Progress: resolved 223, reused 0, downloaded 195, added 0
+Progress: resolved 265, reused 0, downloaded 237, added 0
+Progress: resolved 231, reused 0, downloaded 202, added 0
+Progress: resolved 280, reused 0, downloaded 248, added 0
+Progress: resolved 239, reused 0, downloaded 207, added 0
+Progress: resolved 286, reused 0, downloaded 257, added 0
+Progress: resolved 244, reused 0, downloaded 212, added 0
+Progress: resolved 294, reused 0, downloaded 261, added 0
+Progress: resolved 249, reused 0, downloaded 217, added 0
+Progress: resolved 306, reused 0, downloaded 274, added 0
+Progress: resolved 249, reused 0, downloaded 219, added 0
+Progress: resolved 322, reused 0, downloaded 286, added 0
+Progress: resolved 255, reused 0, downloaded 223, added 0
+Progress: resolved 328, reused 0, downloaded 293, added 0
+Progress: resolved 270, reused 0, downloaded 236, added 0
+Progress: resolved 340, reused 0, downloaded 306, added 0
+Progress: resolved 279, reused 0, downloaded 247, added 0
+Progress: resolved 347, reused 0, downloaded 313, added 0
+Progress: resolved 284, reused 0, downloaded 251, added 0
+Progress: resolved 357, reused 0, downloaded 322, added 0
+Progress: resolved 295, reused 0, downloaded 262, added 0
+Progress: resolved 360, reused 0, downloaded 325, added 0
+Progress: resolved 306, reused 0, downloaded 272, added 0
+Progress: resolved 364, reused 0, downloaded 327, added 0
+Progress: resolved 314, reused 0, downloaded 280, added 0
+Progress: resolved 367, reused 0, downloaded 332, added 0
+Progress: resolved 325, reused 0, downloaded 288, added 0
+Progress: resolved 372, reused 0, downloaded 336, added 0
+Progress: resolved 330, reused 0, downloaded 296, added 0
+Progress: resolved 382, reused 0, downloaded 345, added 0
+Progress: resolved 333, reused 0, downloaded 301, added 0
+Progress: resolved 398, reused 0, downloaded 361, added 0
+Progress: resolved 346, reused 0, downloaded 312, added 0
+Progress: resolved 408, reused 0, downloaded 371, added 0
+Progress: resolved 364, reused 0, downloaded 325, added 0
+Progress: resolved 419, reused 0, downloaded 377, added 0
+Progress: resolved 389, reused 0, downloaded 350, added 0
+Progress: resolved 438, reused 0, downloaded 398, added 0
+! The local project doesn't define a 'packageManager' field. Corepack will now add one referencing pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748.
+! For more details about this field, consult the documentation at https://nodejs.org/api/packages.html#packagemanager
+
+Progress: resolved 425, reused 0, downloaded 383, added 0
+Progress: resolved 460, reused 0, downloaded 418, added 0
+@eslint/eslintrc is linked to /app/node_modules from /node_modules/.pnpm/@eslint+eslintrc@3.3.1/node_modules/@eslint/eslintrc
+@eslint/js is linked to /app/node_modules from /node_modules/.pnpm/@eslint+js@9.33.0/node_modules/@eslint/js
+@nestjs/schematics is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+schematics@11.0.7_chokidar@4.0.3_typescript@5.8.3/node_modules/@nestjs/schematics
+@nestjs/testing is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+testing@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0._4c74e21d168b77223d525be10e870e1b/node_modules/@nestjs/testing
+@nestjs/cli is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+cli@11.0.10_@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3_5b5980d1fa133793b3ee1e7cb14d46e8/node_modules/@nestjs/cli
+@swc/core is linked to /app/node_modules from /node_modules/.pnpm/@swc+core@1.13.3_@swc+helpers@0.5.17/node_modules/@swc/core
+@swc/cli is linked to /app/node_modules from /node_modules/.pnpm/@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3/node_modules/@swc/cli
+@types/jest is linked to /app/node_modules from /node_modules/.pnpm/@types+jest@29.5.14/node_modules/@types/jest
+@types/multer is linked to /app/node_modules from /node_modules/.pnpm/@types+multer@2.0.0/node_modules/@types/multer
+@types/express is linked to /app/node_modules from /node_modules/.pnpm/@types+express@5.0.3/node_modules/@types/express
+@types/passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/@types+passport-jwt@4.0.1/node_modules/@types/passport-jwt
+@types/pg is linked to /app/node_modules from /node_modules/.pnpm/@types+pg@8.15.5/node_modules/@types/pg
+@types/supertest is linked to /app/node_modules from /node_modules/.pnpm/@types+supertest@6.0.3/node_modules/@types/supertest
+@types/node is linked to /app/node_modules from /node_modules/.pnpm/@types+node@22.17.1/node_modules/@types/node
+@types/amqplib is linked to /app/node_modules from /node_modules/.pnpm/@types+amqplib@0.10.7/node_modules/@types/amqplib
+@types/minio is linked to /app/node_modules from /node_modules/.pnpm/@types+minio@7.1.1/node_modules/@types/minio
+eslint is linked to /app/node_modules from /node_modules/.pnpm/eslint@9.33.0_jiti@2.5.1/node_modules/eslint
+eslint-config-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-config-prettier@10.1.8_eslint@9.33.0_jiti@2.5.1_/node_modules/eslint-config-prettier
+eslint-plugin-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-plugin-prettier@5.5.4_@types+eslint@9.6.1_eslint-config-prettier@10.1.8_eslint@9_3a384dcedea3cb3f6c6f14a244180d44/node_modules/eslint-plugin-prettier
+globals is linked to /app/node_modules from /node_modules/.pnpm/globals@16.3.0/node_modules/globals
+jest is linked to /app/node_modules from /node_modules/.pnpm/jest@29.7.0_@types+node@22.17.1_babel-plugin-macros@3.1.0_ts-node@10.9.2_@swc+core@1.13_e2e9051cd7d805f3647861793916a578/node_modules/jest
+prettier is linked to /app/node_modules from /node_modules/.pnpm/prettier@3.6.2/node_modules/prettier
+source-map-support is linked to /app/node_modules from /node_modules/.pnpm/source-map-support@0.5.21/node_modules/source-map-support
+prisma is linked to /app/node_modules from /node_modules/.pnpm/prisma@6.13.0_magicast@0.3.5_typescript@5.8.3/node_modules/prisma
+ts-loader is linked to /app/node_modules from /node_modules/.pnpm/ts-loader@9.5.2_typescript@5.8.3_webpack@5.100.2_@swc+core@1.13.3_@swc+helpers@0.5.17__esbuild@0.25.5_/node_modules/ts-loader
+ts-node is linked to /app/node_modules from /node_modules/.pnpm/ts-node@10.9.2_@swc+core@1.13.3_@swc+helpers@0.5.17__@types+node@22.17.1_typescript@5.8.3/node_modules/ts-node
+ts-jest is linked to /app/node_modules from /node_modules/.pnpm/ts-jest@29.4.1_@babel+core@7.28.0_@jest+transform@30.0.5_@jest+types@30.0.5_babel-jest@_3b8dc1a3bcba2d89bf35b088685a9531/node_modules/ts-jest
+tsconfig-paths is linked to /app/node_modules from /node_modules/.pnpm/tsconfig-paths@4.2.0/node_modules/tsconfig-paths
+@faker-js/faker is linked to /app/node_modules from /node_modules/.pnpm/@faker-js+faker@9.9.0/node_modules/@faker-js/faker
+@nestjs/common is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_reflect-metadata@0.2.2_rxjs@7.8.2/node_modules/@nestjs/common
+@nestjs/config is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+config@4.0.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14_21dcc2f7621b8b5487ab85d7ad2143bc/node_modules/@nestjs/config
+@nestjs/core is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+core@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._6b43ae8343efe3323bb5fcd8a3d61ef5/node_modules/@nestjs/core
+@nestjs/jwt is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+jwt@11.0.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_0f285f00119380d9826a154eb9f7c16f/node_modules/@nestjs/jwt
+@nestjs/mapped-types is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+mapped-types@2.1.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validato_b032379d484bfb0f86cbc7916d936f59/node_modules/@nestjs/mapped-types
+@nestjs/passport is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+passport@11.0.5_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0_6c1f1cb5cdfdbf8dd3ae20fe663ccfad/node_modules/@nestjs/passport
+@nestjs/platform-express is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+platform-express@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-val_b526c34b153db673bc7f39ff71491a51/node_modules/@nestjs/platform-express
+@prisma/client is linked to /app/node_modules from /node_modules/.pnpm/@prisma+client@6.13.0_prisma@6.13.0_magicast@0.3.5_typescript@5.8.3__typescript@5.8.3/node_modules/@prisma/client
+typescript is linked to /app/node_modules from /node_modules/.pnpm/typescript@5.8.3/node_modules/typescript
+supertest is linked to /app/node_modules from /node_modules/.pnpm/supertest@7.1.4/node_modules/supertest
+typescript-eslint is linked to /app/node_modules from /node_modules/.pnpm/typescript-eslint@8.39.0_eslint@9.33.0_jiti@2.5.1__typescript@5.8.3/node_modules/typescript-eslint
+amqplib is linked to /app/node_modules from /node_modules/.pnpm/amqplib@0.10.8/node_modules/amqplib
+argon2 is linked to /app/node_modules from /node_modules/.pnpm/argon2@0.44.0/node_modules/argon2
+class-transformer is linked to /app/node_modules from /node_modules/.pnpm/class-transformer@0.5.1/node_modules/class-transformer
+amqp-connection-manager is linked to /app/node_modules from /node_modules/.pnpm/amqp-connection-manager@4.1.14_amqplib@0.10.8/node_modules/amqp-connection-manager
+minio is linked to /app/node_modules from /node_modules/.pnpm/minio@8.0.5/node_modules/minio
+multer is linked to /app/node_modules from /node_modules/.pnpm/multer@2.0.2/node_modules/multer
+nest-winston is linked to /app/node_modules from /node_modules/.pnpm/nest-winston@1.10.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._8a872b4ebaa592604294bd4d4b13a092/node_modules/nest-winston
+passport is linked to /app/node_modules from /node_modules/.pnpm/passport@0.7.0/node_modules/passport
+passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/passport-jwt@4.0.1/node_modules/passport-jwt
+pg is linked to /app/node_modules from /node_modules/.pnpm/pg@8.16.3/node_modules/pg
+reflect-metadata is linked to /app/node_modules from /node_modules/.pnpm/reflect-metadata@0.2.2/node_modules/reflect-metadata
+class-validator is linked to /app/node_modules from /node_modules/.pnpm/class-validator@0.14.2/node_modules/class-validator
+winston is linked to /app/node_modules from /node_modules/.pnpm/winston@3.17.0/node_modules/winston
+winston-transport is linked to /app/node_modules from /node_modules/.pnpm/winston-transport@4.9.0/node_modules/winston-transport
+rxjs is linked to /app/node_modules from /node_modules/.pnpm/rxjs@7.8.2/node_modules/rxjs
+uuid is linked to /app/node_modules from /node_modules/.pnpm/uuid@11.1.0/node_modules/uuid
+@types/uuid is linked to /app/node_modules from /node_modules/.pnpm/@types+uuid@10.0.0/node_modules/@types/uuid
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 435, reused 0, downloaded 396, added 0
+Progress: resolved 475, reused 0, downloaded 430, added 0
+Progress: resolved 6, reused 0, downloaded 3, added 0
+ WARN  deprecated @types/minio@7.1.1: This is a stub types definition. minio provides its own type definitions, so you do not need this installed.
+Progress: resolved 438, reused 0, downloaded 397, added 0
+Progress: resolved 483, reused 0, downloaded 438, added 0
+Progress: resolved 11, reused 0, downloaded 5, added 0
+Progress: resolved 446, reused 0, downloaded 404, added 0
+Progress: resolved 484, reused 0, downloaded 442, added 0
+Progress: resolved 14, reused 0, downloaded 11, added 0
+Progress: resolved 461, reused 0, downloaded 418, added 0
+Progress: resolved 20, reused 0, downloaded 13, added 0
+Progress: resolved 473, reused 0, downloaded 430, added 0
+Progress: resolved 484, reused 0, downloaded 443, added 0
+Progress: resolved 20, reused 0, downloaded 15, added 0
+Progress: resolved 476, reused 0, downloaded 432, added 0
+Progress: resolved 24, reused 0, downloaded 20, added 0
+Progress: resolved 479, reused 0, downloaded 437, added 0
+Progress: resolved 29, reused 0, downloaded 24, added 0
+Progress: resolved 481, reused 0, downloaded 440, added 0
+Progress: resolved 36, reused 0, downloaded 28, added 0
+Progress: resolved 481, reused 0, downloaded 442, added 0
+Progress: resolved 40, reused 0, downloaded 33, added 0
+Progress: resolved 46, reused 0, downloaded 37, added 0
+Progress: resolved 51, reused 0, downloaded 40, added 0
+Progress: resolved 51, reused 0, downloaded 45, added 0
+Progress: resolved 52, reused 0, downloaded 47, added 0
+Progress: resolved 484, reused 0, downloaded 444, added 0
+Progress: resolved 53, reused 0, downloaded 48, added 0
+Progress: resolved 486, reused 0, downloaded 445, added 0
+Progress: resolved 53, reused 0, downloaded 50, added 0
+Progress: resolved 487, reused 0, downloaded 447, added 0
+Progress: resolved 482, reused 0, downloaded 442, added 0
+Progress: resolved 487, reused 0, downloaded 448, added 0
+Progress: resolved 486, reused 0, downloaded 444, added 0
+Progress: resolved 53, reused 0, downloaded 51, added 0
+Progress: resolved 489, reused 0, downloaded 446, added 0
+Progress: resolved 489, reused 0, downloaded 448, added 0
+Progress: resolved 488, reused 0, downloaded 448, added 0
+Progress: resolved 490, reused 0, downloaded 448, added 0
+Progress: resolved 54, reused 0, downloaded 51, added 0
+Progress: resolved 492, reused 0, downloaded 451, added 0
+Progress: resolved 493, reused 0, downloaded 451, added 0
+Progress: resolved 489, reused 0, downloaded 448, added 0
+Progress: resolved 495, reused 0, downloaded 451, added 0
+Progress: resolved 490, reused 0, downloaded 450, added 0
+Progress: resolved 497, reused 0, downloaded 453, added 0
+Progress: resolved 495, reused 0, downloaded 454, added 0
+Progress: resolved 498, reused 0, downloaded 453, added 0
+Progress: resolved 501, reused 0, downloaded 455, added 0
+Progress: resolved 503, reused 0, downloaded 454, added 0
+Progress: resolved 505, reused 0, downloaded 456, added 0
+Progress: resolved 506, reused 0, downloaded 454, added 0
+Progress: resolved 509, reused 0, downloaded 457, added 0
+Progress: resolved 54, reused 0, downloaded 52, added 0
+Progress: resolved 523, reused 0, downloaded 464, added 0
+Progress: resolved 518, reused 0, downloaded 461, added 0
+Progress: resolved 529, reused 0, downloaded 471, added 0
+Progress: resolved 527, reused 0, downloaded 466, added 0
+Progress: resolved 541, reused 0, downloaded 480, added 0
+Progress: resolved 535, reused 0, downloaded 474, added 0
+Progress: resolved 555, reused 0, downloaded 493, added 0
+Progress: resolved 537, reused 0, downloaded 477, added 0
+Progress: resolved 568, reused 0, downloaded 507, added 0
+Progress: resolved 549, reused 0, downloaded 488, added 0
+Progress: resolved 576, reused 0, downloaded 516, added 0
+Progress: resolved 553, reused 0, downloaded 491, added 0
+Progress: resolved 587, reused 0, downloaded 523, added 0
+Progress: resolved 558, reused 0, downloaded 498, added 0
+Progress: resolved 598, reused 0, downloaded 537, added 0
+Progress: resolved 564, reused 0, downloaded 504, added 0
+Progress: resolved 610, reused 0, downloaded 544, added 0
+Progress: resolved 54, reused 0, downloaded 53, added 0
+Progress: resolved 571, reused 0, downloaded 509, added 0
+Progress: resolved 622, reused 0, downloaded 557, added 0
+Progress: resolved 583, reused 0, downloaded 520, added 0
+Progress: resolved 636, reused 0, downloaded 570, added 0
+Progress: resolved 594, reused 0, downloaded 531, added 0
+Progress: resolved 651, reused 0, downloaded 583, added 0
+Progress: resolved 596, reused 0, downloaded 535, added 0
+Progress: resolved 659, reused 0, downloaded 593, added 0
+Progress: resolved 603, reused 0, downloaded 539, added 0
+Progress: resolved 665, reused 0, downloaded 599, added 0
+Progress: resolved 613, reused 0, downloaded 549, added 0
+Progress: resolved 680, reused 0, downloaded 612, added 0
+Progress: resolved 618, reused 0, downloaded 551, added 0
+Progress: resolved 696, reused 0, downloaded 625, added 0
+Progress: resolved 623, reused 0, downloaded 558, added 0
+Progress: resolved 717, reused 0, downloaded 643, added 0
+Progress: resolved 638, reused 0, downloaded 571, added 0
+Progress: resolved 732, reused 0, downloaded 659, added 0
+Progress: resolved 654, reused 0, downloaded 586, added 0
+Progress: resolved 55, reused 0, downloaded 53, added 0
+Progress: resolved 741, reused 0, downloaded 666, added 0
+Progress: resolved 666, reused 0, downloaded 595, added 0
+Progress: resolved 759, reused 0, downloaded 683, added 0
+Progress: resolved 673, reused 0, downloaded 604, added 0
+Progress: resolved 779, reused 0, downloaded 701, added 0
+Progress: resolved 690, reused 0, downloaded 618, added 0
+Progress: resolved 786, reused 0, downloaded 708, added 0
+Progress: resolved 703, reused 0, downloaded 630, added 0
+Progress: resolved 798, reused 0, downloaded 721, added 0
+Progress: resolved 722, reused 0, downloaded 649, added 0
+Progress: resolved 819, reused 0, downloaded 739, added 0
+Progress: resolved 746, reused 0, downloaded 673, added 0
+Progress: resolved 834, reused 0, downloaded 753, added 0
+Progress: resolved 763, reused 0, downloaded 687, added 0
+Progress: resolved 847, reused 0, downloaded 764, added 0
+Progress: resolved 768, reused 0, downloaded 694, added 0
+Progress: resolved 56, reused 0, downloaded 53, added 0
+Progress: resolved 875, reused 0, downloaded 793, added 0
+Progress: resolved 774, reused 0, downloaded 697, added 0
+Progress: resolved 903, reused 0, downloaded 816, added 0
+container exited on killed
+Progress: resolved 910, reused 0, downloaded 863, added 0
+Error: building at STEP "RUN pnpm install": while running runtime: exit status 1
+
+Progress: resolved 910, reused 0, downloaded 880, added 0
+Progress: resolved 911, reused 0, downloaded 880, added 0
+Progress: resolved 911, reused 0, downloaded 884, added 0
+Progress: resolved 57, reused 0, downloaded 53, added 0
+Progress: resolved 911, reused 0, downloaded 885, added 0
+Progress: resolved 69, reused 0, downloaded 60, added 0
+Progress: resolved 75, reused 0, downloaded 68, added 0
+Progress: resolved 912, reused 0, downloaded 885, added 0
+ WARN  2 deprecated subdependencies found: glob@7.2.3, inflight@1.0.6
+Packages: +889
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 86, reused 0, downloaded 75, added 0
+Progress: resolved 912, reused 0, downloaded 885, added 681
+Progress: resolved 92, reused 0, downloaded 79, added 0
+Progress: resolved 912, reused 0, downloaded 885, added 886
+Progress: resolved 96, reused 0, downloaded 84, added 0
+Progress: resolved 912, reused 0, downloaded 886, added 887
+Progress: resolved 107, reused 0, downloaded 90, added 0
+Progress: resolved 127, reused 0, downloaded 106, added 0
+Progress: resolved 152, reused 0, downloaded 128, added 0
+Progress: resolved 165, reused 0, downloaded 138, added 0
+Progress: resolved 182, reused 0, downloaded 152, added 0
+Progress: resolved 185, reused 0, downloaded 158, added 0
+Progress: resolved 188, reused 0, downloaded 164, added 0
+Progress: resolved 194, reused 0, downloaded 169, added 0
+Progress: resolved 203, reused 0, downloaded 178, added 0
+Progress: resolved 208, reused 0, downloaded 183, added 0
+Progress: resolved 219, reused 0, downloaded 192, added 0
+Progress: resolved 234, reused 0, downloaded 203, added 0
+Progress: resolved 244, reused 0, downloaded 216, added 0
+Progress: resolved 260, reused 0, downloaded 230, added 0
+Progress: resolved 912, reused 0, downloaded 887, added 887
+Progress: resolved 281, reused 0, downloaded 248, added 0
+Progress: resolved 912, reused 0, downloaded 887, added 888
+Progress: resolved 301, reused 0, downloaded 265, added 0
+Progress: resolved 339, reused 0, downloaded 300, added 0
+(29/30) Installing pyc (3.12.11-r0)
+(30/30) Installing python3-pyc (3.12.11-r0)
+Executing busybox-1.37.0-r18.trigger
+OK: 263 MiB in 48 packages
+Progress: resolved 379, reused 0, downloaded 342, added 0
+Progress: resolved 389, reused 0, downloaded 355, added 0
+Progress: resolved 408, reused 0, downloaded 371, added 0
+--> 7cd0e7cbd865
+[1/2] STEP 7/10: RUN corepack enable
+--> fe60d2317569
+[1/2] STEP 8/10: RUN pnpm install
+! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-10.14.0.tgz
+Progress: resolved 451, reused 0, downloaded 407, added 0
+Progress: resolved 461, reused 0, downloaded 419, added 0
+Progress: resolved 473, reused 0, downloaded 430, added 0
+Progress: resolved 484, reused 0, downloaded 441, added 0
+Progress: resolved 486, reused 0, downloaded 444, added 0
+Progress: resolved 486, reused 0, downloaded 445, added 0
+Progress: resolved 487, reused 0, downloaded 447, added 0
+Progress: resolved 488, reused 0, downloaded 447, added 0
+Progress: resolved 493, reused 0, downloaded 450, added 0
+Progress: resolved 510, reused 0, downloaded 464, added 0
+Progress: resolved 527, reused 0, downloaded 483, added 0
+Progress: resolved 532, reused 0, downloaded 488, added 0
+Progress: resolved 548, reused 0, downloaded 503, added 0
+Progress: resolved 574, reused 0, downloaded 520, added 0
+Progress: resolved 606, reused 0, downloaded 543, added 0
+Progress: resolved 626, reused 0, downloaded 560, added 0
+Progress: resolved 642, reused 0, downloaded 574, added 0
+Progress: resolved 661, reused 0, downloaded 593, added 0
+Progress: resolved 689, reused 0, downloaded 617, added 0
+Progress: resolved 716, reused 0, downloaded 642, added 0
+! The local project doesn't define a 'packageManager' field. Corepack will now add one referencing pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748.
+! For more details about this field, consult the documentation at https://nodejs.org/api/packages.html#packagemanager
+
+Progress: resolved 749, reused 0, downloaded 673, added 0
+@eslint/eslintrc is linked to /app/node_modules from /node_modules/.pnpm/@eslint+eslintrc@3.3.1/node_modules/@eslint/eslintrc
+@eslint/js is linked to /app/node_modules from /node_modules/.pnpm/@eslint+js@9.33.0/node_modules/@eslint/js
+@swc/cli is linked to /app/node_modules from /node_modules/.pnpm/@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3/node_modules/@swc/cli
+@swc/core is linked to /app/node_modules from /node_modules/.pnpm/@swc+core@1.13.3_@swc+helpers@0.5.17/node_modules/@swc/core
+@nestjs/cli is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+cli@11.0.10_@swc+cli@0.6.0_@swc+core@1.13.3_@swc+helpers@0.5.17__chokidar@4.0.3_5b5980d1fa133793b3ee1e7cb14d46e8/node_modules/@nestjs/cli
+@nestjs/schematics is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+schematics@11.0.7_chokidar@4.0.3_typescript@5.8.3/node_modules/@nestjs/schematics
+@nestjs/testing is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+testing@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0._4c74e21d168b77223d525be10e870e1b/node_modules/@nestjs/testing
+@types/minio is linked to /app/node_modules from /node_modules/.pnpm/@types+minio@7.1.1/node_modules/@types/minio
+@types/multer is linked to /app/node_modules from /node_modules/.pnpm/@types+multer@2.0.0/node_modules/@types/multer
+@types/jest is linked to /app/node_modules from /node_modules/.pnpm/@types+jest@29.5.14/node_modules/@types/jest
+@types/amqplib is linked to /app/node_modules from /node_modules/.pnpm/@types+amqplib@0.10.7/node_modules/@types/amqplib
+@types/passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/@types+passport-jwt@4.0.1/node_modules/@types/passport-jwt
+@types/pg is linked to /app/node_modules from /node_modules/.pnpm/@types+pg@8.15.5/node_modules/@types/pg
+@types/supertest is linked to /app/node_modules from /node_modules/.pnpm/@types+supertest@6.0.3/node_modules/@types/supertest
+@types/node is linked to /app/node_modules from /node_modules/.pnpm/@types+node@22.17.1/node_modules/@types/node
+@types/express is linked to /app/node_modules from /node_modules/.pnpm/@types+express@5.0.3/node_modules/@types/express
+eslint is linked to /app/node_modules from /node_modules/.pnpm/eslint@9.33.0_jiti@2.5.1/node_modules/eslint
+eslint-config-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-config-prettier@10.1.8_eslint@9.33.0_jiti@2.5.1_/node_modules/eslint-config-prettier
+eslint-plugin-prettier is linked to /app/node_modules from /node_modules/.pnpm/eslint-plugin-prettier@5.5.4_@types+eslint@9.6.1_eslint-config-prettier@10.1.8_eslint@9_3a384dcedea3cb3f6c6f14a244180d44/node_modules/eslint-plugin-prettier
+globals is linked to /app/node_modules from /node_modules/.pnpm/globals@16.3.0/node_modules/globals
+prettier is linked to /app/node_modules from /node_modules/.pnpm/prettier@3.6.2/node_modules/prettier
+prisma is linked to /app/node_modules from /node_modules/.pnpm/prisma@6.13.0_magicast@0.3.5_typescript@5.8.3/node_modules/prisma
+jest is linked to /app/node_modules from /node_modules/.pnpm/jest@29.7.0_@types+node@22.17.1_babel-plugin-macros@3.1.0_ts-node@10.9.2_@swc+core@1.13_e2e9051cd7d805f3647861793916a578/node_modules/jest
+source-map-support is linked to /app/node_modules from /node_modules/.pnpm/source-map-support@0.5.21/node_modules/source-map-support
+supertest is linked to /app/node_modules from /node_modules/.pnpm/supertest@7.1.4/node_modules/supertest
+ts-jest is linked to /app/node_modules from /node_modules/.pnpm/ts-jest@29.4.1_@babel+core@7.28.0_@jest+transform@30.0.5_@jest+types@30.0.5_babel-jest@_3b8dc1a3bcba2d89bf35b088685a9531/node_modules/ts-jest
+ts-loader is linked to /app/node_modules from /node_modules/.pnpm/ts-loader@9.5.2_typescript@5.8.3_webpack@5.100.2_@swc+core@1.13.3_@swc+helpers@0.5.17__esbuild@0.25.5_/node_modules/ts-loader
+ts-node is linked to /app/node_modules from /node_modules/.pnpm/ts-node@10.9.2_@swc+core@1.13.3_@swc+helpers@0.5.17__@types+node@22.17.1_typescript@5.8.3/node_modules/ts-node
+typescript is linked to /app/node_modules from /node_modules/.pnpm/typescript@5.8.3/node_modules/typescript
+@faker-js/faker is linked to /app/node_modules from /node_modules/.pnpm/@faker-js+faker@9.9.0/node_modules/@faker-js/faker
+@nestjs/common is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_reflect-metadata@0.2.2_rxjs@7.8.2/node_modules/@nestjs/common
+@nestjs/config is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+config@4.0.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14_21dcc2f7621b8b5487ab85d7ad2143bc/node_modules/@nestjs/config
+@nestjs/core is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+core@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._6b43ae8343efe3323bb5fcd8a3d61ef5/node_modules/@nestjs/core
+@nestjs/jwt is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+jwt@11.0.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14.2_0f285f00119380d9826a154eb9f7c16f/node_modules/@nestjs/jwt
+@nestjs/passport is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+passport@11.0.5_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0_6c1f1cb5cdfdbf8dd3ae20fe663ccfad/node_modules/@nestjs/passport
+@nestjs/platform-express is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+platform-express@11.1.6_@nestjs+common@11.1.6_class-transformer@0.5.1_class-val_b526c34b153db673bc7f39ff71491a51/node_modules/@nestjs/platform-express
+typescript-eslint is linked to /app/node_modules from /node_modules/.pnpm/typescript-eslint@8.39.0_eslint@9.33.0_jiti@2.5.1__typescript@5.8.3/node_modules/typescript-eslint
+@prisma/client is linked to /app/node_modules from /node_modules/.pnpm/@prisma+client@6.13.0_prisma@6.13.0_magicast@0.3.5_typescript@5.8.3__typescript@5.8.3/node_modules/@prisma/client
+amqp-connection-manager is linked to /app/node_modules from /node_modules/.pnpm/amqp-connection-manager@4.1.14_amqplib@0.10.8/node_modules/amqp-connection-manager
+@types/uuid is linked to /app/node_modules from /node_modules/.pnpm/@types+uuid@10.0.0/node_modules/@types/uuid
+amqplib is linked to /app/node_modules from /node_modules/.pnpm/amqplib@0.10.8/node_modules/amqplib
+argon2 is linked to /app/node_modules from /node_modules/.pnpm/argon2@0.44.0/node_modules/argon2
+class-transformer is linked to /app/node_modules from /node_modules/.pnpm/class-transformer@0.5.1/node_modules/class-transformer
+class-validator is linked to /app/node_modules from /node_modules/.pnpm/class-validator@0.14.2/node_modules/class-validator
+minio is linked to /app/node_modules from /node_modules/.pnpm/minio@8.0.5/node_modules/minio
+multer is linked to /app/node_modules from /node_modules/.pnpm/multer@2.0.2/node_modules/multer
+nest-winston is linked to /app/node_modules from /node_modules/.pnpm/nest-winston@1.10.2_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validator@0.14._8a872b4ebaa592604294bd4d4b13a092/node_modules/nest-winston
+passport is linked to /app/node_modules from /node_modules/.pnpm/passport@0.7.0/node_modules/passport
+passport-jwt is linked to /app/node_modules from /node_modules/.pnpm/passport-jwt@4.0.1/node_modules/passport-jwt
+pg is linked to /app/node_modules from /node_modules/.pnpm/pg@8.16.3/node_modules/pg
+rxjs is linked to /app/node_modules from /node_modules/.pnpm/rxjs@7.8.2/node_modules/rxjs
+reflect-metadata is linked to /app/node_modules from /node_modules/.pnpm/reflect-metadata@0.2.2/node_modules/reflect-metadata
+uuid is linked to /app/node_modules from /node_modules/.pnpm/uuid@11.1.0/node_modules/uuid
+winston-transport is linked to /app/node_modules from /node_modules/.pnpm/winston-transport@4.9.0/node_modules/winston-transport
+@nestjs/mapped-types is linked to /app/node_modules from /node_modules/.pnpm/@nestjs+mapped-types@2.1.0_@nestjs+common@11.1.6_class-transformer@0.5.1_class-validato_b032379d484bfb0f86cbc7916d936f59/node_modules/@nestjs/mapped-types
+winston is linked to /app/node_modules from /node_modules/.pnpm/winston@3.17.0/node_modules/winston
+tsconfig-paths is linked to /app/node_modules from /node_modules/.pnpm/tsconfig-paths@4.2.0/node_modules/tsconfig-paths
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ WARN  deprecated @types/minio@7.1.1: This is a stub types definition. minio provides its own type definitions, so you do not need this installed.
+Progress: resolved 771, reused 0, downloaded 694, added 0
+Progress: resolved 7, reused 0, downloaded 5, added 0
+Progress: resolved 781, reused 0, downloaded 703, added 0
+Progress: resolved 15, reused 0, downloaded 10, added 0
+Progress: resolved 792, reused 0, downloaded 713, added 0
+Progress: resolved 20, reused 0, downloaded 15, added 0
+Progress: resolved 802, reused 0, downloaded 720, added 0
+Progress: resolved 27, reused 0, downloaded 21, added 0
+Progress: resolved 819, reused 0, downloaded 738, added 0
+Progress: resolved 34, reused 0, downloaded 26, added 0
+Progress: resolved 847, reused 0, downloaded 763, added 0
+Progress: resolved 43, reused 0, downloaded 32, added 0
+Progress: resolved 867, reused 0, downloaded 780, added 0
+Progress: resolved 51, reused 0, downloaded 44, added 0
+Progress: resolved 887, reused 0, downloaded 806, added 0
+Progress: resolved 53, reused 0, downloaded 45, added 0
+Progress: resolved 904, reused 0, downloaded 820, added 0
+Progress: resolved 54, reused 0, downloaded 47, added 0
+Progress: resolved 906, reused 0, downloaded 847, added 0
+Progress: resolved 54, reused 0, downloaded 49, added 0
+Progress: resolved 908, reused 0, downloaded 878, added 0
+Progress: resolved 54, reused 0, downloaded 50, added 0
+Progress: resolved 911, reused 0, downloaded 882, added 0
+Progress: resolved 54, reused 0, downloaded 51, added 0
+Progress: resolved 54, reused 0, downloaded 53, added 0
+Progress: resolved 911, reused 0, downloaded 883, added 0
+Progress: resolved 911, reused 0, downloaded 884, added 0
+Progress: resolved 55, reused 0, downloaded 53, added 0
+Progress: resolved 56, reused 0, downloaded 53, added 0
+container exited on killed
+Progress: resolved 61, reused 0, downloaded 53, added 0
+Error: building at STEP "RUN pnpm install": while running runtime: exit status 1
+
+Progress: resolved 63, reused 0, downloaded 56, added 0
+Progress: resolved 68, reused 0, downloaded 60, added 0
+Progress: resolved 79, reused 0, downloaded 70, added 0
+Progress: resolved 92, reused 0, downloaded 82, added 0
+Progress: resolved 98, reused 0, downloaded 87, added 0
+Progress: resolved 115, reused 0, downloaded 97, added 0
+Progress: resolved 146, reused 0, downloaded 122, added 0
+Progress: resolved 159, reused 0, downloaded 133, added 0
+Progress: resolved 177, reused 0, downloaded 150, added 0
+Progress: resolved 912, reused 0, downloaded 888, added 888
+Progress: resolved 912, reused 0, downloaded 888, added 889, done
+Progress: resolved 184, reused 0, downloaded 160, added 0
+
+dependencies:
++ @faker-js/faker 9.9.0
++ @nestjs/common 11.1.6
++ @nestjs/config 4.0.2
++ @nestjs/core 11.1.6
++ @nestjs/jwt 11.0.0
++ @nestjs/mapped-types 2.1.0
++ @nestjs/passport 11.0.5
++ @nestjs/platform-express 11.1.6
++ @prisma/client 6.13.0 (6.14.0 is available)
++ @types/uuid 10.0.0
++ amqp-connection-manager 4.1.14
++ amqplib 0.10.8
++ argon2 0.44.0
++ class-transformer 0.5.1
++ class-validator 0.14.2
++ minio 8.0.5
++ multer 2.0.2
++ nest-winston 1.10.2
++ passport 0.7.0
++ passport-jwt 4.0.1
++ pg 8.16.3
++ reflect-metadata 0.2.2
++ rxjs 7.8.2
++ uuid 11.1.0
++ winston 3.17.0
++ winston-transport 4.9.0
+
+devDependencies:
++ @eslint/eslintrc 3.3.1
++ @eslint/js 9.33.0
++ @nestjs/cli 11.0.10
++ @nestjs/schematics 11.0.7
++ @nestjs/testing 11.1.6
++ @swc/cli 0.6.0 (0.7.8 is available)
++ @swc/core 1.13.3
++ @types/amqplib 0.10.7
++ @types/express 5.0.3
++ @types/jest 29.5.14 (30.0.0 is available)
++ @types/minio 7.1.1 deprecated
++ @types/multer 2.0.0
++ @types/node 22.17.1 (24.2.1 is available)
++ @types/passport-jwt 4.0.1
++ @types/pg 8.15.5
++ @types/supertest 6.0.3
++ eslint 9.33.0
++ eslint-config-prettier 10.1.8
++ eslint-plugin-prettier 5.5.4
++ globals 16.3.0
++ jest 29.7.0 (30.0.5 is available)
++ prettier 3.6.2
++ prisma 6.14.0
++ source-map-support 0.5.21
++ supertest 7.1.4
++ ts-jest 29.4.1
++ ts-loader 9.5.2
++ ts-node 10.9.2
++ tsconfig-paths 4.2.0
++ typescript 5.9.2
++ typescript-eslint 8.39.1
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @nestjs/core, @prisma/client, @prisma/engines,      │
+│   @swc/core, argon2, prisma.                                                 │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 3m 22.9s using pnpm v10.14.0
+Progress: resolved 192, reused 0, downloaded 166, added 0
+Progress: resolved 200, reused 0, downloaded 177, added 0
+Progress: resolved 209, reused 0, downloaded 183, added 0
+Progress: resolved 224, reused 0, downloaded 197, added 0
+Progress: resolved 241, reused 0, downloaded 212, added 0
+Progress: resolved 253, reused 0, downloaded 225, added 0
+Progress: resolved 268, reused 0, downloaded 237, added 0
+Progress: resolved 286, reused 0, downloaded 257, added 0
+Progress: resolved 304, reused 0, downloaded 272, added 0
+Progress: resolved 330, reused 0, downloaded 298, added 0
+Progress: resolved 350, reused 0, downloaded 318, added 0
+Progress: resolved 385, reused 0, downloaded 348, added 0
+Progress: resolved 400, reused 0, downloaded 363, added 0
+Progress: resolved 439, reused 0, downloaded 393, added 0
+Progress: resolved 485, reused 0, downloaded 442, added 0
+Progress: resolved 490, reused 0, downloaded 446, added 0
+Progress: resolved 497, reused 0, downloaded 452, added 0
+Progress: resolved 503, reused 0, downloaded 463, added 0
+Progress: resolved 506, reused 0, downloaded 464, added 0
+--> 1ee9cf31df48
+[1/2] STEP 9/10: RUN pnpm prisma generate
+Progress: resolved 509, reused 0, downloaded 466, added 0
+Progress: resolved 509, reused 0, downloaded 467, added 0
+Progress: resolved 510, reused 0, downloaded 468, added 0
+Progress: resolved 514, reused 0, downloaded 471, added 0
+Progress: resolved 526, reused 0, downloaded 481, added 0
+Progress: resolved 542, reused 0, downloaded 484, added 0
+Progress: resolved 555, reused 0, downloaded 494, added 0
+Progress: resolved 566, reused 0, downloaded 504, added 0
+Progress: resolved 577, reused 0, downloaded 514, added 0
+Progress: resolved 603, reused 0, downloaded 538, added 0
+Progress: resolved 619, reused 0, downloaded 555, added 0
+Progress: resolved 641, reused 0, downloaded 571, added 0
+Progress: resolved 657, reused 0, downloaded 588, added 0
+Progress: resolved 684, reused 0, downloaded 610, added 0
+Progress: resolved 728, reused 0, downloaded 651, added 0
+Progress: resolved 764, reused 0, downloaded 691, added 0
+Progress: resolved 780, reused 0, downloaded 700, added 0
+Progress: resolved 831, reused 0, downloaded 749, added 0
+Progress: resolved 898, reused 0, downloaded 813, added 0
+Progress: resolved 910, reused 0, downloaded 851, added 0
+Progress: resolved 910, reused 0, downloaded 882, added 0
+Progress: resolved 911, reused 0, downloaded 882, added 0
+Progress: resolved 911, reused 0, downloaded 883, added 0
+Progress: resolved 911, reused 0, downloaded 884, added 0
+ WARN  2 deprecated subdependencies found: glob@7.2.3, inflight@1.0.6
+Packages: +889
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 912, reused 0, downloaded 885, added 667
+Progress: resolved 912, reused 0, downloaded 886, added 887
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.14.0) to ./generated/prisma in 69ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Need your database queries to be 1000x faster? Accelerate offers you that and more: https://pris.ly/tip-2-accelerate
+
+--> 3308061e2d77
+[1/2] STEP 10/10: RUN pnpm build
+
+> hris@0.0.1 build /app
+> nest build
+
+Progress: resolved 912, reused 0, downloaded 887, added 887
+Progress: resolved 912, reused 0, downloaded 887, added 888
+Progress: resolved 912, reused 0, downloaded 888, added 889, done
+
+dependencies:
++ @faker-js/faker 9.9.0
++ @nestjs/common 11.1.6
++ @nestjs/config 4.0.2
++ @nestjs/core 11.1.6
++ @nestjs/jwt 11.0.0
++ @nestjs/mapped-types 2.1.0
++ @nestjs/passport 11.0.5
++ @nestjs/platform-express 11.1.6
++ @prisma/client 6.13.0 (6.14.0 is available)
++ @types/uuid 10.0.0
++ amqp-connection-manager 4.1.14
++ amqplib 0.10.8
++ argon2 0.44.0
++ class-transformer 0.5.1
++ class-validator 0.14.2
++ minio 8.0.5
++ multer 2.0.2
++ nest-winston 1.10.2
++ passport 0.7.0
++ passport-jwt 4.0.1
++ pg 8.16.3
++ reflect-metadata 0.2.2
++ rxjs 7.8.2
++ uuid 11.1.0
++ winston 3.17.0
++ winston-transport 4.9.0
+
+devDependencies:
++ @eslint/eslintrc 3.3.1
++ @eslint/js 9.33.0
++ @nestjs/cli 11.0.10
++ @nestjs/schematics 11.0.7
++ @nestjs/testing 11.1.6
++ @swc/cli 0.6.0 (0.7.8 is available)
++ @swc/core 1.13.3
++ @types/amqplib 0.10.7
++ @types/express 5.0.3
++ @types/jest 29.5.14 (30.0.0 is available)
++ @types/minio 7.1.1 deprecated
++ @types/multer 2.0.0
++ @types/node 22.17.1 (24.2.1 is available)
++ @types/passport-jwt 4.0.1
++ @types/pg 8.15.5
++ @types/supertest 6.0.3
++ eslint 9.33.0
++ eslint-config-prettier 10.1.8
++ eslint-plugin-prettier 5.5.4
++ globals 16.3.0
++ jest 29.7.0 (30.0.5 is available)
++ prettier 3.6.2
++ prisma 6.14.0
++ source-map-support 0.5.21
++ supertest 7.1.4
++ ts-jest 29.4.1
++ ts-loader 9.5.2
++ ts-node 10.9.2
++ tsconfig-paths 4.2.0
++ typescript 5.9.2
++ typescript-eslint 8.39.1
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @nestjs/core, @prisma/client, @prisma/engines,      │
+│   @swc/core, argon2, prisma.                                                 │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1m 32.7s using pnpm v10.14.0
+webpack 5.100.2 compiled [1m[32msuccessfully[39m[22m in 2365 ms
+--> cd9864dcd29e
+[2/2] STEP 1/8: FROM node:23-alpine AS runner
+[2/2] STEP 2/8: WORKDIR /app
+--> ffdda9154a6e
+[1/2] STEP 9/10: RUN pnpm prisma generate
+--> 93c2927c0d4d
+[2/2] STEP 3/8: COPY --from=builder /app/node_modules ./node_modules
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.14.0) to ./generated/prisma in 64ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Want to turn off tips and other hints? https://pris.ly/tip-4-nohints
+
+--> baef17c60603
+[1/2] STEP 10/10: RUN pnpm build
+
+> hris@0.0.1 build /app
+> nest build
+
+webpack 5.100.2 compiled [1m[32msuccessfully[39m[22m in 2374 ms
+--> 90329d1a63dd
+[2/2] STEP 1/8: FROM node:23-alpine AS runner_hr
+--> ae46200d950c
+[2/2] STEP 4/8: COPY --from=builder /app ./
+[2/2] STEP 2/8: WORKDIR /app
+--> 4b1402cdbb52
+[2/2] STEP 3/8: COPY --from=builder /app/node_modules ./node_modules
+--> 5928e83aa4e1
+[2/2] STEP 5/8: RUN ls -lh
+total 300K   
+-rw-r--r--    1 root     root        4.9K Aug 10 09:16 README.md
+drwxr-xr-x    8 root     root         122 Aug 14 07:51 apps
+drwxr-xr-x    3 root     root          18 Aug 11 14:10 dist
+-rw-r--r--    1 root     root         856 Aug 10 09:16 eslint.config.mjs
+drwxr-xr-x    3 root     root          20 Aug 11 03:13 generated
+drwxr-xr-x    4 root     root          32 Aug 12 06:29 libs
+-rw-r--r--    1 root     root        2.8K Aug 14 07:51 nest-cli.json
+drwxr-xr-x    1 root     root        4.0K Aug 15 03:55 node_modules
+-rw-r--r--    1 root     root        3.3K Aug 15 03:52 package.json
+-rw-r--r--    1 root     root      266.2K Aug 15 03:55 pnpm-lock.yaml
+drwxr-xr-x    3 root     root          45 Aug 11 04:24 prisma
+-rw-r--r--    1 root     root          97 Aug 10 09:16 tsconfig.build.json
+-rw-r--r--    1 root     root         956 Aug 14 07:51 tsconfig.json
+--> f67cf654e1e8
+[2/2] STEP 6/8: RUN ls -lh dist
+total 0      
+drwxr-xr-x    8 root     root         122 Aug 15 03:56 apps
+--> b548f48cf80a
+[2/2] STEP 7/8: EXPOSE 3005
+--> a301f0fc5fc3
+[2/2] STEP 8/8: CMD ["node", "dist/apps/log_message/main.js"]
+[2/2] COMMIT nx_logger_service
+--> 4bd79fe5efdc
+Successfully tagged localhost/nx_logger_service:latest
+4bd79fe5efdc09ac26cf0c3712cdc9e744e03e7970ed95f30b95d566e3ae1e74
+--> e3152339a7e7
+[2/2] STEP 4/8: COPY --from=builder /app ./
+--> 1c9f35214ac9
+[2/2] STEP 5/8: RUN ls -lh
+total 300K   
+-rw-r--r--    1 root     root        4.9K Aug 10 09:16 README.md
+drwxr-xr-x    8 root     root         122 Aug 14 07:51 apps
+drwxr-xr-x    3 root     root          18 Aug 11 14:10 dist
+-rw-r--r--    1 root     root         856 Aug 10 09:16 eslint.config.mjs
+drwxr-xr-x    3 root     root          20 Aug 11 03:13 generated
+drwxr-xr-x    4 root     root          32 Aug 12 06:29 libs
+-rw-r--r--    1 root     root        2.8K Aug 14 07:51 nest-cli.json
+drwxr-xr-x    1 root     root        4.0K Aug 15 03:56 node_modules
+-rw-r--r--    1 root     root        3.3K Aug 15 03:55 package.json
+-rw-r--r--    1 root     root      266.2K Aug 15 03:56 pnpm-lock.yaml
+drwxr-xr-x    3 root     root          45 Aug 11 04:24 prisma
+-rw-r--r--    1 root     root          97 Aug 10 09:16 tsconfig.build.json
+-rw-r--r--    1 root     root         956 Aug 14 07:51 tsconfig.json
+--> 2abc44bb39f1
+[2/2] STEP 6/8: RUN ls -lh dist
+total 0      
+drwxr-xr-x    8 root     root         122 Aug 15 03:57 apps
+--> 33698a0a9293
+[2/2] STEP 7/8: EXPOSE 3000
+--> 79befd84d7e1
+[2/2] STEP 8/8: CMD ["node", "dist/apps/hris/main.js"]
+[2/2] COMMIT nx_hr_apps
+--> f2cbdeba5a5a
+Successfully tagged localhost/nx_hr_apps:latest
+f2cbdeba5a5ad1b5d64c2611c03c822356240f0e67a889af458305b24c95754f
+ERROR:podman_compose:Build command failed

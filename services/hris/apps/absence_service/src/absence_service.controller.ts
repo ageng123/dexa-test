@@ -19,8 +19,25 @@ export class AbsenceServiceController {
       }else{
        let curData = await this.repos.getAbsence(req.user.employeeId)
 
-       absence = await this.repos.patchAbsence(curData.id, body)
+       absence = await this.repos.patchAbsence(`${curData?.id}`, body)
       }
+      return {
+        message: "Update Data Berhasil",
+        success: true,
+        data: {
+          ...absence
+        },
+      }
+    }catch(err){
+      throw err
+    }
+  }
+  @Get()
+  @UseGuards(GlobalAuthJwtGuard)
+  async getTodayAttendance(@Req() req: any): Promise<any> {
+    try {
+      let absence = await this.repos.getAbsence(req.user.employee_id);
+
       return {
         message: "Update Data Berhasil",
         success: true,

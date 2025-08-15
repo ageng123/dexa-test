@@ -14,15 +14,18 @@
     "@tanstack/react-query": "^5.85.0",
     "cookies-next": "^6.1.0",
     "flowbite-react": "^0.12.7",
+    "luxon": "^3.7.1",
     "next": "15.4.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-hook-form": "^7.62.0",
+    "react-hot-toast": "^2.5.2",
     "react-icons": "^5.5.0",
     "yup": "^1.7.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/luxon": "^3.7.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

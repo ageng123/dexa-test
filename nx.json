@@ -6,6 +6,9 @@
     "production": ["default"],
     "sharedGlobals": []
   },
+  "sync": {
+    "applyChanges": true
+  },
   "nxCloudId": "68977fa4a67e1f155b31e118",
   "plugins": [
     {
@@ -25,6 +28,6 @@
   ],
   "projects": {
     "employee_app": "apps/employee_app"
-  },
+  }
 
 }

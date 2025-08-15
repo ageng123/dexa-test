@@ -73,6 +73,15 @@
         "tsConfigPath": "apps/hris/tsconfig.app.json"
       }
     },
+    "log_message": {
+      "type": "application",
+      "root": "apps/log_message",
+      "entryFile": "main",
+      "sourceRoot": "apps/log_message/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/log_message/tsconfig.app.json"
+      }
+    },
     "profile_service": {
       "type": "application",
       "root": "apps/profile_service",

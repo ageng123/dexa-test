@@ -23,6 +23,16 @@ export class AbsenceServiceModel {
         })
     }
     getByDate(employeeId: string, date: Date){
+        return this.dbService.absences.findFirst({
+            where: {
+                date: date.getDate(),
+                month: date.getMonth() + 1,
+                year: date.getFullYear(),
+                employee_id: employeeId
+            } as any
+        })
+    }
+    checkDate(employeeId: string, date: Date){
         return this.dbService.absences.findFirstOrThrow({
             where: {
                 date: date.getDate(),

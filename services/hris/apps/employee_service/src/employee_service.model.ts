@@ -14,6 +14,16 @@ export class EmployeeServiceModel {
             },
         })
     }
+    getAllUser(){
+        return this.dbService.employees.findMany({
+            where: {
+                deleted_at: null
+            },
+            select: {
+                id:true
+            }
+        })
+    }
     getByIdUsers(id: string){
         return this.dbService.users.findFirst({
             where: {
@@ -28,8 +38,14 @@ export class EmployeeServiceModel {
             }
         })
     }
-    getAll(){
-        return this.dbService.employees.findMany()
+    getAll(idData: string[]){
+        return this.dbService.employees.findMany({
+            where: {
+                id: {
+                    in: idData
+                }
+            }
+        })
     }
     store(data: any){
         let employeeId = uuidv4()
@@ -97,4 +113,29 @@ export class EmployeeServiceModel {
             })
         ])
     }
+    createRole = (data: any) => this.dbService.roles.create(data)
+    updateRole = (id: string, data: any) => this.dbService.roles.update({
+        where: {
+            id
+        },
+        data
+    })
+    getAllRole = () => this.dbService.roles.findMany()
+    getRole = (id: string) => this.dbService.roles.findFirstOrThrow({
+        where: {
+            id
+        }
+    })
+    firstAssignRole = (data: any) => this.dbService.employee_roles.create(data)
+    updateAssignRole = (id: string, data: any) => this.dbService.employee_roles.update({
+        where: {
+            id
+        },
+        data
+    })
+    checkAssignedRole = (employeeId: string) => this.dbService.employee_roles.findFirstOrThrow({
+        where: {
+            employee_id: employeeId
+        }
+    })
 }

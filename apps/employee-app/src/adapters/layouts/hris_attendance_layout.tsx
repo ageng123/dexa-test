@@ -22,6 +22,7 @@ import {
     HiMenu,
     HiX
 } from 'react-icons/hi';
+import QueryClientAppProvider from "@amw/employee-app/cores/providers/query-client";
 
 // Material Design Icons
 
@@ -79,7 +80,7 @@ class HRISAttendanceLayout extends Component<LayoutProps, LayoutState> {
                                 <div className="flex items-center">
                                     <HiClock className="h-8 w-8 text-blue-600 mr-3" />
                                     <span className="self-center text-xl font-semibold sm:text-2xl whitespace-nowrap dark:text-white">
-                                        Attendance
+                                        HRIS
                                       </span>
                                 </div>
                             </NavbarBrand>
@@ -169,12 +170,21 @@ class HRISAttendanceLayout extends Component<LayoutProps, LayoutState> {
                                     <SidebarItem href={`/${this.props.locale}/dashboard/home`} icon={HiChartPie}>
                                         Dashboard
                                     </SidebarItem>
+                                    <SidebarCollapse label={"Employees"} icon={HiClock}>
+                                        <SidebarItem href={`/${this.props.locale}/employee/list`}>
+                                            List
+                                        </SidebarItem>
+                                    </SidebarCollapse>
                                     <SidebarCollapse label={"Attendance"} icon={HiClock}>
                                         <SidebarItem href={`/${this.props.locale}/attendance/request`}>
                                             Attendance Request
                                         </SidebarItem>
                                     </SidebarCollapse>
-
+                                    <SidebarCollapse label={"Roles"} icon={HiClock}>
+                                        <SidebarItem href={`/${this.props.locale}/roles/list`}>
+                                            List
+                                        </SidebarItem>
+                                    </SidebarCollapse>
                                 </SidebarItemGroup>
                             </SidebarItems>
                         </Sidebar>
@@ -185,22 +195,25 @@ class HRISAttendanceLayout extends Component<LayoutProps, LayoutState> {
     }
 
 
-
-    render() {
+    override render(): any {
         return (
-            <div className="bg-gray-50 dark:bg-gray-900 min-h-screen">
-                {this.renderTopNavbar()}
-                {this.renderSidebar()}
+            <QueryClientAppProvider>
+                <div className="bg-gray-50 dark:bg-gray-900 min-h-screen">
+                    {this.renderTopNavbar()}
+                    {this.renderSidebar()}
 
-                <div className="p-4 sm:ml-64 mt-6">
-                    <div className="p-4 border-2 border-gray-200 border-dashed rounded-lg dark:border-gray-700 mt-14">
-                        {/* Main Content Area */}
-                        <main className="h-full">
-                            {this.props.children}
-                        </main>
+                    <div className="p-4 sm:ml-64 mt-6">
+                        <div
+                            className="p-4 border-2 border-gray-200 border-dashed rounded-lg dark:border-gray-700 mt-14">
+                            {/* Main Content Area */}
+                            <main className="h-full">
+                                {this.props.children}
+                            </main>
+                        </div>
                     </div>
                 </div>
-            </div>
+            </QueryClientAppProvider>
+
         );
     }
 }

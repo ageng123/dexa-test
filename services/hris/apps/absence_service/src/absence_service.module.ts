@@ -10,6 +10,6 @@ import {AuthModule} from "@app/auth";
 @Module({
   imports: [AuthModule],
   controllers: [AbsenceServiceController],
-  providers: [AbsenceServiceService, AbsenceServiceRepository, AbsenceServiceModel],
+  providers: [AbsenceServiceService, PrismaService, AbsenceServiceRepository, AbsenceServiceModel],
 })
 export class AbsenceServiceModule {}

@@ -39,12 +39,12 @@ export class AbsenceServiceRepository {
         employeeId: string,
 
     ){
-        return this.absenceModel.getByDate(employeeId, new Date())
+        return this.absenceModel.getByDate(employeeId, new Date()).catch(err => undefined)
     }
     async checkAbsence(
         employeeId: string
     ): Promise<boolean>{
-        return await this.absenceModel.getByDate(employeeId, new Date()).then(a => true).catch(e => false)
+        return await this.absenceModel.checkDate(employeeId, new Date()).then(a => true).catch(e => false)
     }
     async todayAbsence(
         employeeId: string,

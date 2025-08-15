@@ -5,6 +5,7 @@ import {yupResolver} from "@hookform/resolvers/yup";
 import {useQuery, useQueryClient, UseQueryResult} from "@tanstack/react-query";
 import employeeApi from "@amw/hr-app/adapters/data_sources/api/employee-api";
 import {useParams, useRouter} from "next/navigation";
+import toast from "react-hot-toast";
 
 const formSchemeAdd = yup.object().shape({
     email: yup.string().email().required(),
@@ -31,7 +32,7 @@ const EmployeeFormContext = createContext<EmployeeFormContextProps | any>(null)
 export const EmployeeFormContextProvider = (props: PropsWithChildren) => {
     const [id, setId] = useState<string | null>(null)
     const queryClient = useQueryClient()
-    const {data} = useQuery({
+    const {data}: any = useQuery({
         queryKey: ["employee",id],
         queryFn: () => employeeApi.getbyId(`${id}`),
         enabled: !!id,
@@ -52,6 +53,7 @@ export const EmployeeFormContextProvider = (props: PropsWithChildren) => {
     })
     const param: any = useParams();
     const router = useRouter()
+
     useEffect(() => {
         queryClient.invalidateQueries()
 
@@ -86,9 +88,16 @@ export const EmployeeFormContextProvider = (props: PropsWithChildren) => {
                 dataSaved = await employeeApi.putEmployee(id, data)
             }
             console.warn(dataSaved)
+            toast.success(dataSaved.data.message, {
+                duration: 2000,
+                position: "top-right",
+            })
             router.push(`/${param.locale}/employee/list`)
-        }catch(err){
+        }catch(err: any){
             console.error(err)
+            toast.error(err.message, {
+                duration: 2000,
+            })
         }
     }
     return <EmployeeFormContext value={{

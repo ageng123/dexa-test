@@ -1,5 +1,5 @@
 "use client"
-import AppScreen from "@amw/dexa_employee/adapters/screens";
+import AppScreen from "@amw/employee-app/adapters/screens";
 
 const DashboardPage = () => <AppScreen.dashboardMainScreen />
 export default DashboardPage

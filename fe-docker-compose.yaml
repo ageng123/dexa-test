@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  fe_hr:
+    container_name: dexa-hr-fe
+    build:
+      context: .
+      dockerfile: fe-hr.Dockerfile
+    ports:
+      - "3080:3000"
+  fe_employee:
+    container_name: dexa-hr-employee
+    build:
+      context: .
+      dockerfile: fe-employee.Dockerfile
+    ports:
+      - "3081:3000"

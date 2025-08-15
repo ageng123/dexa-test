@@ -38,3 +38,63 @@ services:
     environment:
       MINIO_ROOT_USER: root
       MINIO_ROOT_PASSWORD: dexaroot
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    ports:
+      - "5672:5672"      # AMQP
+      - "15672:15672"    # RabbitMQ Management UI
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+  hr_apps:
+    build:
+      context: .
+      dockerfile: hr_service.Dockerfile
+    container_name: dexa-hris-main
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    depends_on:
+      - pgsql
+      - minio
+      - logger_service
+  employee_service:
+    build:
+      context: .
+      dockerfile: employee_service.Dockerfile
+    container_name: dexa-employee-service
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env
+    depends_on:
+      - pgsql
+      - minio
+      - logger_service
+  attendance_service:
+    build:
+      context: .
+      dockerfile: attendance_service.Dockerfile
+    container_name: dexa-attendance-service
+    ports:
+      - "3004:3004"
+    env_file:
+      - .env
+    depends_on:
+      - pgsql
+      - minio
+      - logger_service
+  logger_service:
+    build:
+      context: .
+      dockerfile: log_service.Dockerfile
+    container_name: dexa-log
+    ports:
+      - "3005:3005"
+    env_file:
+      - .env
+    depends_on:
+      - pgsql
+      - minio
+      - rabbitmq

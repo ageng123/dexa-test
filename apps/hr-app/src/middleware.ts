@@ -1,6 +1,5 @@
 import {NextRequest, NextResponse} from "next/server";
 const locales = ['en', 'id']; // supported locales
-const PUBLIC_PATHS = ['/', '/login', '/signup'];
 const defaultLocale = "en"
 
 export async function middleware(req: NextRequest) {
@@ -36,6 +35,7 @@ export async function middleware(req: NextRequest) {
     //     res.headers.set('x-role', payload.role as string);
     //     return res;
     // }
+    return NextResponse.next()
 }
 export const config = {
     matcher: '/((?!api|_next/static|_next/image|favicon.ico).*)', // ✅ Matches ALL paths

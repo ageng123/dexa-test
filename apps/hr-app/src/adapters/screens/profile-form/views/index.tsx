@@ -1,6 +1,9 @@
+import {ProfileFormProviders} from "@amw/hr-app/adapters/screens/profile-form/providers/profile-form-providers";
+
 const ProfileFormScreen = () => {
-    return <div>
-        Profile
+    return <div className={"flex flex-col gap-3"}>
+        <h1>Profile Form</h1>
+        <ProfileFormProviders />
     </div>
 }
 export default ProfileFormScreen

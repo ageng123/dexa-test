@@ -1,5 +1,6 @@
 import HRISAttendanceLayout from "@amw/hr-app/adapters/layouts/hris_attendance_layout";
-import {PropsWithChildren, ReactNode} from "react";
+import {ReactNode} from "react";
+import {Toaster} from "react-hot-toast";
 interface LayoutProps {
     children: ReactNode;
     params: any;
@@ -10,6 +11,8 @@ const DashboardLayout = async (props: LayoutProps) => {
         {
             props.children
         }
+        <Toaster />
+
     </HRISAttendanceLayout>
 }
 export default DashboardLayout;
